@@ -1,0 +1,12 @@
+feature,sensitivity,measurement_type
+Marital Status,protected_demographic,nominal
+Nacionality,protected_demographic,nominal
+Mother's qualification,sensitive_socioeconomic,nominal
+Father's qualification,sensitive_socioeconomic,nominal
+Mother's occupation,sensitive_socioeconomic,nominal
+Father's occupation,sensitive_socioeconomic,nominal
+Displaced,sensitive_socioeconomic,binary
+Educational special needs,protected_demographic,binary
+Gender,protected_demographic,binary
+Age at enrollment,protected_demographic,count
+International,protected_demographic,binary

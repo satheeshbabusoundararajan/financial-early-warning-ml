@@ -1,0 +1,63 @@
+{
+ "protocol_file_sha256": "7c4555caa3d53fe1fd75fe92b3925f88ab3668ca8f128c397d2912edec6dd1fb",
+ "protocol_commit": "717909e1e8c8f023f454de428b5b14634e98e275",
+ "test_opened_utc": "2026-12-11T20:33:05.010484+00:00",
+ "completed_utc": "2026-12-11T20:33:20.608487+00:00",
+ "input_checks": {
+  "dataset_sha256": true,
+  "split_file_sha256": true,
+  "development_ids": true,
+  "test_ids": true,
+  "development_counts": true,
+  "test_counts": true,
+  "no_overlap": true,
+  "feature_manifest_sha256": true
+ },
+ "model_spec_mismatches": {
+  "B_LR": [],
+  "C_LR": [],
+  "B_RF": [],
+  "C_GB": [],
+  "A_LR": [],
+  "Dummy": [],
+  "CS_LR": []
+ },
+ "development_rows": 3539,
+ "test_rows": 885,
+ "test_positives": 101,
+ "model_artefacts_sha256": {
+  "B_LR": "cab04eda8a26a96657edcfae36406612eb78723b4df1f409bdeb2d3e5078aeec",
+  "C_LR": "619ea8a9626386dabe10dd03d4268142468346a40c7efde32b2621598923507b",
+  "B_RF": "6b277d3ca0e1e8c47126df2770a55bf5593aa0f221ec0024eb88f23dc4dedd11",
+  "C_GB": "4f8d410c0074a360b1bfd34a47d3e044f318ae0844a5240648bede13338d242d",
+  "A_LR": "40cff9c24ade1d25fee56303fa9a3537ace0358fb92dd0ac703f0f5f43453cfe",
+  "Dummy": "736f9fadfd47a49960735cc87ab0ca89108382332eeab711acfb0ef07af0b48f",
+  "CS_LR": "96859c109872f5473484ba370985306d839f059a1fba6cd7b9df0a2ca907e571",
+  "clustering_k4": "1a263b2d7bab0177d676f6c19a0f93d4777a4c29462d3f92b1e9d2923eddabd7"
+ },
+ "outputs": [
+  "bootstrap_intervals.csv",
+  "bootstrap_paired_differences.csv",
+  "case_contributions.csv",
+  "case_error_analysis_log.csv",
+  "case_summaries.csv",
+  "cluster_profiles_dev_vs_test.csv",
+  "cluster_top20_selection.csv",
+  "cluster_validation.csv",
+  "development_references.csv",
+  "development_vs_test.csv",
+  "final_fit_records.csv",
+  "subgroup_metrics_top20.csv",
+  "test_cluster_assignments.csv",
+  "test_metrics_default_threshold.csv",
+  "test_policy_metrics.csv",
+  "test_predictions.csv"
+ ],
+ "versions": {
+  "python": "3.12.14",
+  "sklearn": "1.7.2",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3"
+ },
+ "runtime_seconds": 23.0
+}

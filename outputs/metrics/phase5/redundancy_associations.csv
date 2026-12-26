@@ -1,0 +1,21 @@
+feature_a,feature_b,measure,n,association
+Curricular units 1st sem (approved),Curricular units 2nd sem (approved),"spearman (records present, defined values)",3383,0.8764513609715482
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (enrolled),"spearman (records present, defined values)",3383,0.9576576956922633
+Curricular units 1st sem (grade),Curricular units 2nd sem (grade),"spearman (records present, defined values)",2817,0.6610182498603897
+Curricular units 1st sem (approved),Curricular units 1st sem (grade),"spearman (records present, defined values)",2972,0.38008790923033614
+Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),"spearman (records present, defined values)",2848,0.4071831671358215
+Curricular units 1st sem (enrolled),Curricular units 1st sem (approved),"spearman (records present, defined values)",3383,0.6846626670817982
+Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),"spearman (records present, defined values)",3383,0.16950300022734865
+Curricular units 1st sem (approved),completion_rate_1st_sem,"spearman (records present, defined values)",3383,0.7952925880800841
+Curricular units 2nd sem (approved),completion_rate_2nd_sem,"spearman (records present, defined values)",3382,0.8305332306769683
+completion_rate_1st_sem,completion_rate_2nd_sem,"spearman (records present, defined values)",3382,0.7664449486499822
+Curricular units 1st sem (credited),Curricular units 2nd sem (credited),"spearman (records present, defined values)",3383,0.9124671249547709
+Curricular units 1st sem (credited),Curricular units 1st sem (approved),"spearman (records present, defined values)",3383,0.3479274351973647
+Curricular units 2nd sem (credited),Curricular units 2nd sem (approved),"spearman (records present, defined values)",3383,0.30621960570080065
+Curricular units 1st sem (credited),Age at enrollment,"spearman (records present, defined values)",3383,0.3018000313627669
+Application mode,Age at enrollment,correlation ratio (eta),3539,0.7471799393222274
+Marital Status,Age at enrollment,correlation ratio (eta),3539,0.6334286578220533
+Course,Age at enrollment,correlation ratio (eta),3539,0.5178142609632974
+Previous qualification,Age at enrollment,correlation ratio (eta),3539,0.4944091050514481
+Application mode,Age >= 23 (binary),cramers_v,3539,0.8231117654248055
+1st sem credited > 0,debtor rate (credited > 0 vs = 0),difference in debtor rate,445,0.05853098874874753

@@ -1,0 +1,8 @@
+{
+  "course_171_students": 178,
+  "course_171_with_missing_record": 156,
+  "missing_records_outside_course_171": 0,
+  "cramers_v_course_vs_indicator": 0.9308209859967423,
+  "debtor_rate_course171_missing": 0.12179487179487179,
+  "debtor_rate_course171_present": 0.22727272727272727
+}

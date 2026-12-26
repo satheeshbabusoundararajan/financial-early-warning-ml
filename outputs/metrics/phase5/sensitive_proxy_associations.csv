@@ -1,0 +1,21 @@
+sensitive_feature,associated_predictor,association
+Gender,Course,0.4302955308360992
+Gender,Curricular units 2nd sem (approved),0.238518632325009
+Gender,Curricular units 2nd sem (grade),0.2200681341973197
+Gender,Curricular units 1st sem (grade),0.2136193010981648
+Age at enrollment,Application mode,0.7471799393222274
+Age at enrollment,Marital Status,0.6334286578220533
+Age at enrollment,Course,0.5178142609632974
+Age at enrollment,Previous qualification,0.4944091050514481
+International,Application mode,0.5262634615254437
+International,Mother's occupation,0.1592118602694381
+International,Course,0.0978947202974687
+International,Mother's qualification,0.0966824847374775
+Marital Status,Age at enrollment,0.6334286578220533
+Marital Status,Displaced,0.2840399856540871
+Marital Status,Application mode,0.2266404384839917
+Marital Status,Course,0.1628949062634461
+Educational special needs,Course,0.0761254553658534
+Educational special needs,Curricular units 1st sem (enrolled),0.0400216647686068
+Educational special needs,Age at enrollment,0.0376338740213888
+Educational special needs,Curricular units 2nd sem (enrolled),0.0363305942842833

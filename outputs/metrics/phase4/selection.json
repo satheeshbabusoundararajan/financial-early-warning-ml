@@ -1,0 +1,128 @@
+{
+  "B": {
+    "configuration": "B",
+    "best_by_mean_ap": "tuning|B|random_forest|tuned",
+    "best_mean_ap": 0.27417236421859287,
+    "best_fold_sd": 0.037571056406420875,
+    "eligibility_floor": 0.23660130781217198,
+    "eligible": [
+      {
+        "experiment_id": "tuning|B|random_forest|tuned",
+        "average_precision_mean": 0.27417236421859287,
+        "average_precision_std": 0.037571056406420875
+      },
+      {
+        "experiment_id": "imbalance|B|random_forest|class_weight",
+        "average_precision_mean": 0.25768467029613695,
+        "average_precision_std": 0.02032283449712082
+      },
+      {
+        "experiment_id": "imbalance|B|random_forest|none",
+        "average_precision_mean": 0.2561153114653704,
+        "average_precision_std": 0.025868639257176865
+      },
+      {
+        "experiment_id": "imbalance|B|random_forest|ros_0.5",
+        "average_precision_mean": 0.25608499690942566,
+        "average_precision_std": 0.023688525944639504
+      },
+      {
+        "experiment_id": "tuning|B|logistic_regression|tuned",
+        "average_precision_mean": 0.2551837475436217,
+        "average_precision_std": 0.01329094010819524
+      },
+      {
+        "experiment_id": "imbalance|B|random_forest|ros_1.0",
+        "average_precision_mean": 0.25296075607124857,
+        "average_precision_std": 0.018958213796600194
+      },
+      {
+        "experiment_id": "imbalance|B|logistic_regression|none",
+        "average_precision_mean": 0.2520934670030694,
+        "average_precision_std": 0.018335520950014207
+      },
+      {
+        "experiment_id": "imbalance|B|logistic_regression|class_weight",
+        "average_precision_mean": 0.24964323063222693,
+        "average_precision_std": 0.01292036850848537
+      },
+      {
+        "experiment_id": "imbalance|B|logistic_regression|ros_0.5",
+        "average_precision_mean": 0.24176532765058117,
+        "average_precision_std": 0.014581716511323312
+      },
+      {
+        "experiment_id": "imbalance|B|logistic_regression|ros_1.0",
+        "average_precision_mean": 0.23958334132442385,
+        "average_precision_std": 0.01501443573907711
+      }
+    ],
+    "preferred": "tuning|B|logistic_regression|tuned",
+    "preferred_mean_ap": 0.2551837475436217,
+    "preferred_fold_sd": 0.01329094010819524,
+    "preferred_params": "{\"model__C\": 0.1, \"model__class_weight\": \"balanced\"}"
+  },
+  "C": {
+    "configuration": "C",
+    "best_by_mean_ap": "tuning|C|gradient_boosting|tuned",
+    "best_mean_ap": 0.23107646353202083,
+    "best_fold_sd": 0.024052903437334253,
+    "eligibility_floor": 0.2070235600946866,
+    "eligible": [
+      {
+        "experiment_id": "tuning|C|gradient_boosting|tuned",
+        "average_precision_mean": 0.23107646353202083,
+        "average_precision_std": 0.024052903437334253
+      },
+      {
+        "experiment_id": "tuning|C|logistic_regression|tuned",
+        "average_precision_mean": 0.22391188933311862,
+        "average_precision_std": 0.014417848530970228
+      },
+      {
+        "experiment_id": "imbalance|C|gradient_boosting|none",
+        "average_precision_mean": 0.2220319214058574,
+        "average_precision_std": 0.010885281571830618
+      },
+      {
+        "experiment_id": "imbalance|C|logistic_regression|none",
+        "average_precision_mean": 0.22070000864759573,
+        "average_precision_std": 0.013107652077371667
+      },
+      {
+        "experiment_id": "imbalance|C|gradient_boosting|class_weight",
+        "average_precision_mean": 0.21965427042980434,
+        "average_precision_std": 0.0323355155198062
+      },
+      {
+        "experiment_id": "imbalance|C|gradient_boosting|ros_1.0",
+        "average_precision_mean": 0.21915369497433862,
+        "average_precision_std": 0.03594537031685633
+      },
+      {
+        "experiment_id": "imbalance|C|logistic_regression|class_weight",
+        "average_precision_mean": 0.21870076275315706,
+        "average_precision_std": 0.008641908436718793
+      },
+      {
+        "experiment_id": "imbalance|C|gradient_boosting|ros_0.5",
+        "average_precision_mean": 0.21755218593871223,
+        "average_precision_std": 0.022427388514347092
+      },
+      {
+        "experiment_id": "imbalance|C|logistic_regression|ros_0.5",
+        "average_precision_mean": 0.21064432462287058,
+        "average_precision_std": 0.00739008919468538
+      },
+      {
+        "experiment_id": "imbalance|C|logistic_regression|ros_1.0",
+        "average_precision_mean": 0.20910737349517056,
+        "average_precision_std": 0.00855297168003357
+      }
+    ],
+    "preferred": "tuning|C|logistic_regression|tuned",
+    "preferred_mean_ap": 0.22391188933311862,
+    "preferred_fold_sd": 0.014417848530970228,
+    "preferred_params": "{\"model__C\": 0.3, \"model__class_weight\": null}"
+  }
+}

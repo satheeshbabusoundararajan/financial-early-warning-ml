@@ -1,0 +1,14 @@
+{
+  "n_rows": 4424,
+  "n_columns_excluding_row_id": 37,
+  "n_features_excluding_outcome": 36,
+  "columns_match_official_order": true,
+  "missing_from_file": [],
+  "unexpected_in_file": [],
+  "numeric_columns": 36,
+  "non_numeric_columns": [
+    "Target"
+  ],
+  "total_missing_cells": 0,
+  "sha256": "a1b1a6531bbb93a5c7fdf0093b47172776652a4ffb12342fb79655c85b74801b"
+}

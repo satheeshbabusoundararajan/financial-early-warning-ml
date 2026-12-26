@@ -1,0 +1,49 @@
+attribute,metric,criterion,reference_level,level,difference_C_LR,difference_CS_LR,ratio_C_LR,ratio_CS_LR,flags,abs_difference_change
+Gender,prevalence,"base rate (context, not a fairness criterion)",female,male,0.036058691041088095,0.036058691041088095,1.3580112896222318,1.3580112896222318,none,0.0
+Gender,selection_rate,demographic parity,female,male,0.16546215914806148,0.16546215914806148,2.1947657206015867,2.1947657206015867,none,0.0
+Gender,recall_tpr,equal opportunity / equalized odds,female,male,0.2785714285714285,0.25634920634920627,1.8666666666666665,1.7975308641975305,none,-0.022222222222222254
+Gender,false_positive_rate,equalized odds,female,male,0.13904225352112676,0.14256338028169013,2.1783241823824304,2.20816423967534,none,0.0035211267605633756
+Gender,false_negative_rate,equal opportunity (complement),female,male,-0.2785714285714286,-0.2563492063492064,0.5894736842105264,0.6222222222222222,none,-0.0222222222222222
+Gender,precision,predictive parity,female,male,0.03623376623376626,0.026233766233766248,1.155,1.1122222222222222,none,-0.010000000000000009
+Age band,prevalence,"base rate (context, not a fairness criterion)",17-19,20-22,0.05746031746031746,0.05746031746031746,1.8044444444444445,1.8044444444444445,none,0.0
+Age band,selection_rate,demographic parity,17-19,20-22,0.07014652014652015,0.06634920634920635,2.110144927536232,1.9288888888888889,none,-0.003797313797313795
+Age band,recall_tpr,equal opportunity / equalized odds,17-19,20-22,0.11803713527851459,0.11803713527851459,1.6137931034482758,1.6137931034482758,none,0.0
+Age band,false_positive_rate,equalized odds,17-19,20-22,0.05388841927303465,0.050114720444390776,2.011904761904762,1.806608357628766,none,-0.0037736988286438747
+Age band,false_negative_rate,equal opportunity (complement),17-19,20-22,-0.11803713527851456,-0.11803713527851456,0.8538587848932677,0.8538587848932677,none,0.0
+Age band,precision,predictive parity,17-19,20-22,0.08260869565217391,0.09801488833746899,1.38,1.5096774193548388,none,0.015406192685295084
+Age band,prevalence,"base rate (context, not a fairness criterion)",17-19,23-29,0.10634920634920636,0.10634920634920636,2.488888888888889,2.488888888888889,none,0.0
+Age band,selection_rate,demographic parity,17-19,23-29,0.38866503866503865,0.373015873015873,7.151046698872786,6.222222222222222,none,-0.01564916564916563
+Age band,recall_tpr,equal opportunity / equalized odds,17-19,23-29,0.5576923076923077,0.5993589743589743,3.9,4.116666666666666,none,0.04166666666666663
+Age band,false_positive_rate,equalized odds,17-19,23-29,0.3341329495175649,0.3072391918545765,7.274274274274274,5.945087945087946,none,-0.026893757662988405
+Age band,false_negative_rate,equal opportunity (complement),17-19,23-29,-0.5576923076923077,-0.5993589743589743,0.30952380952380953,0.25793650793650796,none,0.04166666666666663
+Age band,precision,predictive parity,17-19,23-29,0.07769066286528867,0.12435897435897433,1.3573770491803279,1.6466666666666665,none,0.046668311493685666
+Age band,prevalence,"base rate (context, not a fairness criterion)",17-19,30+,0.06521739130434784,0.06521739130434784,1.9130434782608698,1.9130434782608698,none,0.0
+Age band,selection_rate,demographic parity,17-19,30+,0.3281175346392738,0.3012422360248447,6.192816635160681,5.217391304347826,none,-0.02687529861442911
+Age band,recall_tpr,equal opportunity / equalized odds,17-19,30+,0.39860139860139865,0.3076923076923077,3.0727272727272728,2.5999999999999996,none,-0.09090909090909094
+Age band,false_positive_rate,equalized odds,17-19,30+,0.30645779234600484,0.2903878080967179,6.754596322941646,5.673860911270983,none,-0.01606998424928696
+Age band,false_negative_rate,equal opportunity (complement),17-19,30+,-0.3986013986013986,-0.3076923076923077,0.5064935064935066,0.6190476190476191,none,-0.09090909090909088
+Age band,precision,predictive parity,17-19,30+,-0.011042097998619743,-0.008974358974358998,0.9492063492063492,0.9533333333333333,none,-0.002067739024260745
+International,prevalence,"base rate (context, not a fairness criterion)",no,yes,,,,,small_n;publication_suppressed,
+International,selection_rate,demographic parity,no,yes,,,,,small_n;publication_suppressed,
+International,recall_tpr,equal opportunity / equalized odds,no,yes,,,,,small_n;publication_suppressed,
+International,false_positive_rate,equalized odds,no,yes,,,,,small_n;publication_suppressed,
+International,false_negative_rate,equal opportunity (complement),no,yes,,,,,small_n;publication_suppressed,
+International,precision,predictive parity,no,yes,,,,,small_n;publication_suppressed,
+Marital status (grouped),prevalence,"base rate (context, not a fairness criterion)",single (code 1),other codes,-0.0101713427537716,-0.0101713427537716,0.9118864577173269,0.9118864577173269,none,0.0
+Marital status (grouped),selection_rate,demographic parity,single (code 1),other codes,0.1933237763669875,0.1933237763669875,2.104093567251462,2.104093567251462,none,0.0
+Marital status (grouped),recall_tpr,equal opportunity / equalized odds,single (code 1),other codes,0.06179775280898875,0.07303370786516855,1.141025641025641,1.1710526315789473,none,0.011235955056179803
+Marital status (grouped),false_positive_rate,equalized odds,single (code 1),other codes,0.21217871312747974,0.2107124374676557,2.5073529411764706,2.481503941782899,none,-0.0014662756598240456
+Marital status (grouped),false_negative_rate,equal opportunity (complement),single (code 1),other codes,-0.061797752808988804,-0.0730337078651685,0.8899999999999999,0.8725490196078433,none,0.011235955056179692
+Marital status (grouped),precision,predictive parity,single (code 1),other codes,-0.146031746031746,-0.13862433862433865,0.4945054945054945,0.5075187969924811,none,-0.007407407407407363
+Educational special needs,prevalence,"base rate (context, not a fairness criterion)",no,yes,,,,,few_negatives;few_positives;few_selected;small_n;undefined_recall_tpr;publication_suppressed,
+Educational special needs,selection_rate,demographic parity,no,yes,,,,,few_negatives;few_positives;few_selected;small_n;undefined_recall_tpr;publication_suppressed,
+Educational special needs,recall_tpr,equal opportunity / equalized odds,no,yes,,,,,few_negatives;few_positives;few_selected;small_n;undefined_recall_tpr;undefined_metric;publication_suppressed,
+Educational special needs,false_positive_rate,equalized odds,no,yes,,,,,few_negatives;few_positives;few_selected;small_n;undefined_recall_tpr;publication_suppressed,
+Educational special needs,false_negative_rate,equal opportunity (complement),no,yes,,,,,few_negatives;few_positives;few_selected;small_n;undefined_recall_tpr;undefined_metric;publication_suppressed,
+Educational special needs,precision,predictive parity,no,yes,,,,,few_negatives;few_positives;few_selected;small_n;undefined_recall_tpr;publication_suppressed,
+Displaced,prevalence,"base rate (context, not a fairness criterion)",yes,no,0.06349165623268128,0.06349165623268128,1.7507888349514562,1.7507888349514562,none,0.0
+Displaced,selection_rate,demographic parity,yes,no,0.25249902502103905,0.24795767565015703,4.062359970126961,3.932099514563107,none,-0.00454134937088202
+Displaced,recall_tpr,equal opportunity / equalized odds,yes,no,0.2823770491803278,0.2659836065573771,2.02682563338301,1.9672131147540983,none,-0.016393442622950727
+Displaced,false_positive_rate,equalized odds,yes,no,0.23163116927551106,0.22932170045334016,4.582010582010581,4.424010217113665,none,-0.002309468822170896
+Displaced,false_negative_rate,equal opportunity (complement),yes,no,-0.28237704918032785,-0.265983606557377,0.6105144149236857,0.6331260599208592,none,-0.016393442622950838
+Displaced,precision,predictive parity,yes,no,-0.03567447045707914,-0.03412408759124089,0.8735177865612649,0.875912408759124,none,-0.0015503828658382512

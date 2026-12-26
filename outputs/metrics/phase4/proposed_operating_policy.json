@@ -1,0 +1,28 @@
+{
+  "B": {
+    "experiment_id": "tuning|B|logistic_regression|tuned",
+    "params": "{\"model__C\": 0.1, \"model__class_weight\": \"balanced\"}",
+    "policy": "flag the highest-scoring 20% of the evaluated cohort (fixed capacity, ties averaged)",
+    "development_pooled_oof": {
+      "precision": 0.2446958981612447,
+      "recall": 0.43034825870646765,
+      "lift": 2.154176078588669,
+      "n_flagged": 707.0
+    },
+    "equivalent_development_score_cutoff": 0.6063058636601412,
+    "status": "proposed; not yet tested on the held-out data; development estimates are optimistic"
+  },
+  "C": {
+    "experiment_id": "tuning|C|logistic_regression|tuned",
+    "params": "{\"model__C\": 0.3, \"model__class_weight\": null}",
+    "policy": "flag the highest-scoring 20% of the evaluated cohort (fixed capacity, ties averaged)",
+    "development_pooled_oof": {
+      "precision": 0.2333804809052334,
+      "recall": 0.41044776119402987,
+      "lift": 2.0545609998100023,
+      "n_flagged": 707.0
+    },
+    "equivalent_development_score_cutoff": 0.15426521813252447,
+    "status": "proposed; not yet tested on the held-out data; development estimates are optimistic"
+  }
+}

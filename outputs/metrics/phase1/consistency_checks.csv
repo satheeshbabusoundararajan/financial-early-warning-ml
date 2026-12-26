@@ -1,0 +1,17 @@
+rule,meaning,n_rows,pct_rows
+1st: approved > enrolled,Passed more units than enrolled,0,0.0
+1st: without evaluations > enrolled,More unevaluated units than enrolled,0,0.0
+1st: approved > 0 but grade == 0,Passed units without a grade average,0,0.0
+1st: approved == 0 but grade > 0,Grade average without any passed unit,0,0.0
+1st: enrolled == 0 but evaluations > 0,Evaluations with no enrolment,0,0.0
+1st: enrolled == 0 and credited == 0,No academic activity recorded (informational),180,4.07
+2nd: approved > enrolled,Passed more units than enrolled,0,0.0
+2nd: without evaluations > enrolled,More unevaluated units than enrolled,3,0.07
+2nd: approved > 0 but grade == 0,Passed units without a grade average,0,0.0
+2nd: approved == 0 but grade > 0,Grade average without any passed unit,0,0.0
+2nd: enrolled == 0 but evaluations > 0,Evaluations with no enrolment,0,0.0
+2nd: enrolled == 0 and credited == 0,No academic activity recorded (informational),180,4.07
+International == 1 but nationality Portuguese,International flag contradicts nationality,0,0.0
+International == 0 but nationality not Portuguese,Non-Portuguese nationality not flagged international,0,0.0
+Application mode 'Over 23' but age at enrollment < 23,Admission route implies age >= 23,0,0.0
+Both semesters: zero units enrolled and credited,No recorded academic activity in year 1 (informational),180,4.07

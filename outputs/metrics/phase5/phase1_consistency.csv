@@ -1,0 +1,32 @@
+feature,phase1_measure,phase1_effect,phase1_rank_abs_effect,permutation_group,rank_B_logistic_regression,rank_C_logistic_regression,rank_B_random_forest,rank_C_gradient_boosting
+Curricular units 2nd sem (approved),rank_biserial,-0.2931905661364836,1.0,2nd semester record (6 fields),1.0,,1.0,
+Curricular units 2nd sem (grade),rank_biserial,-0.2689873869416069,2.0,2nd semester record (6 fields),1.0,,1.0,
+Age at enrollment,rank_biserial,0.2358925804512661,3.0,Age at enrollment,18.0,16.0,18.0,2.0
+Curricular units 1st sem (approved),rank_biserial,-0.2301284460705716,4.0,1st semester record (6 fields),5.0,,2.0,
+Curricular units 1st sem (grade),rank_biserial,-0.202992052805783,5.0,1st semester record (6 fields),5.0,,2.0,
+Application mode,cramers_v,0.160039113531095,6.0,Application mode,4.0,3.0,5.0,7.0
+Course,cramers_v,0.1542849796463128,7.0,Course,2.0,1.0,7.0,1.0
+Application order,rank_biserial,-0.1461579574235929,8.0,Application order,14.0,11.0,10.0,9.0
+Previous qualification,cramers_v,0.1426769779840645,9.0,Previous qualification,3.0,2.0,4.0,3.0
+Father's occupation,cramers_v,0.1333163749099977,10.0,Father's occupation,16.0,7.0,6.0,5.0
+Mother's occupation,cramers_v,0.1142371718165278,11.0,Mother's occupation,6.0,4.0,3.0,4.0
+Curricular units 2nd sem (enrolled),rank_biserial,-0.0870416803454833,12.0,2nd semester record (6 fields),1.0,,1.0,
+Displaced,cramers_v,0.0858430216614924,13.0,Displaced,9.0,5.0,9.0,11.0
+Scholarship holder,cramers_v,0.0683874053609647,14.0,Scholarship holder,13.0,,13.0,
+Curricular units 1st sem (enrolled),rank_biserial,-0.064831247016432,15.0,1st semester record (6 fields),5.0,,2.0,
+Curricular units 1st sem (evaluations),rank_biserial,0.0636172024797909,16.0,1st semester record (6 fields),5.0,,2.0,
+Nacionality,cramers_v,0.0628105066306199,17.0,Nacionality,,,,
+Curricular units 1st sem (credited),rank_biserial,0.0625181393003107,18.0,1st semester record (6 fields),5.0,,2.0,
+Previous qualification (grade),rank_biserial,-0.0558008491174982,19.0,Previous qualification (grade),8.0,6.0,8.0,6.0
+Curricular units 2nd sem (credited),rank_biserial,0.0557738879716813,20.0,2nd semester record (6 fields),1.0,,1.0,
+Gender,cramers_v,0.0508567915304899,21.0,Gender,17.0,15.0,19.0,16.0
+Marital Status,cramers_v,0.04963189190843,22.0,Marital Status,19.0,12.0,17.0,12.0
+Admission grade,rank_biserial,-0.0459211751253296,23.0,Admission grade,10.0,10.0,12.0,10.0
+International,cramers_v,0.043554629274256,24.0,International,7.0,9.0,11.0,15.0
+Curricular units 2nd sem (without evaluations),rank_biserial,0.0273853873761571,25.0,2nd semester record (6 fields),1.0,,1.0,
+Mother's qualification,cramers_v,0.0269911228006491,26.0,Mother's qualification,12.0,13.0,16.0,8.0
+Curricular units 2nd sem (evaluations),rank_biserial,0.0174882679366952,27.0,2nd semester record (6 fields),1.0,,1.0,
+Curricular units 1st sem (without evaluations),rank_biserial,-0.0125797534482512,28.0,1st semester record (6 fields),5.0,,2.0,
+Educational special needs,cramers_v,0.0,29.0,Educational special needs,15.0,14.0,14.0,13.0
+Father's qualification,cramers_v,0.0,29.0,Father's qualification,11.0,8.0,15.0,14.0
+Daytime/evening attendance,cramers_v,0.0,29.0,Daytime/evening attendance,,,,

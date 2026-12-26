@@ -1,0 +1,20 @@
+{
+  "debtor_full_dataset": {
+    "counts": {
+      "0": 3921,
+      "1": 503
+    },
+    "prevalence": 0.11369801084990959
+  },
+  "original_outcome_full_dataset": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "macro_distinct_values": {
+    "Unemployment rate": 10,
+    "Inflation rate": 9,
+    "GDP": 10
+  },
+  "macro_distinct_triples": 10
+}

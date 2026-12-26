@@ -1,0 +1,38 @@
+feature,measurement_type,n_unique,mode,mode_share_pct,rarest_level_count,n_levels_under_1pct,mean,std,min,median,max,skewness
+Marital Status,nominal,6,1,88.58,4.0,3.0,,,,,,
+Application mode,nominal,18,1,38.61,1.0,9.0,,,,,,
+Application order,ordinal,8,1,68.4,,,1.7278481012658229,1.313793078362206,0.0,1.0,9.0,1.8810499569187527
+Course,nominal,17,9500,17.31,12.0,1.0,,,,,,
+Daytime/evening attendance,binary,2,1,89.08,483.0,,,,,,,
+Previous qualification,nominal,17,1,84.02,1.0,12.0,,,,,,
+Previous qualification (grade),continuous,101,133.1,11.1,,,132.6133137432188,13.188331685876213,95.0,133.1,190.0,0.3128674880611534
+Nacionality,nominal,21,1,97.51,1.0,20.0,,,,,,
+Mother's qualification,nominal,29,1,24.16,1.0,21.0,,,,,,
+Father's qualification,nominal,34,37,27.33,1.0,27.0,,,,,,
+Mother's occupation,nominal,32,9,35.65,1.0,22.0,,,,,,
+Father's occupation,nominal,46,9,22.83,1.0,34.0,,,,,,
+Admission grade,continuous,620,130.0,3.66,,,126.97811934900544,14.482000818849468,95.0,126.1,190.0,0.5305998610691228
+Displaced,binary,2,1,54.84,1998.0,,,,,,,
+Educational special needs,binary,2,0,98.85,51.0,,,,,,,
+Debtor,binary,2,0,88.63,503.0,,,,,,,
+Tuition fees up to date,binary,2,1,88.07,528.0,,,,,,,
+Gender,binary,2,0,64.83,1556.0,,,,,,,
+Scholarship holder,binary,2,0,75.16,1099.0,,,,,,,
+Age at enrollment,count,46,18,23.42,,,23.265144665461122,7.587815615029815,17.0,20.0,70.0,2.0549883694238757
+International,binary,2,0,97.51,110.0,,,,,,,
+Curricular units 1st sem (credited),count,21,0,86.96,,,0.7099909584086799,2.3605066191181976,0.0,0.0,20.0,4.169048768133995
+Curricular units 1st sem (enrolled),count,23,6,43.17,,,6.2705696202531644,2.480178175307158,0.0,6.0,26.0,1.6190409058476551
+Curricular units 1st sem (evaluations),count,35,8,17.88,,,8.299050632911392,4.179105569144036,0.0,8.0,45.0,0.9766367042003191
+Curricular units 1st sem (approved),count,23,6,26.47,,,4.706600361663653,3.094237979693975,0.0,5.0,26.0,0.7662623977563179
+Curricular units 1st sem (grade),continuous,797,0.0,16.23,,,10.640821575178572,4.843663380671798,0.0,12.28571429,18.875,-1.568145594420324
+Curricular units 1st sem (without evaluations),count,11,0,93.35,,,0.13765822784810128,0.6908801837297979,0.0,0.0,12.0,8.207403102428648
+Curricular units 2nd sem (credited),count,19,0,88.02,,,0.5418173598553345,1.9185461437101994,0.0,0.0,19.0,4.634819505432633
+Curricular units 2nd sem (enrolled),count,22,6,43.24,,,6.232142857142857,2.1959507514632417,0.0,6.0,23.0,0.7881135037395065
+Curricular units 2nd sem (evaluations),count,30,8,17.9,,,8.063291139240507,3.94795094143741,0.0,8.0,33.0,0.33649717718772926
+Curricular units 2nd sem (approved),count,20,6,21.81,,,4.435804701627487,3.014763902385539,0.0,5.0,20.0,0.3062793835136138
+Curricular units 2nd sem (grade),continuous,782,0.0,19.67,,,10.230205722719258,5.210807954658554,0.0,12.2,18.57142857,-1.313650168279601
+Curricular units 2nd sem (without evaluations),count,10,0,93.63,,,0.15031645569620253,0.7537740685130098,0.0,0.0,12.0,7.267700851141788
+Unemployment rate,continuous,10,7.6,12.91,,,11.56613924050633,2.6638504843026354,7.6,11.1,16.2,0.21205105322727916
+Inflation rate,continuous,9,1.4,20.19,,,1.228028933092224,1.3827106915401126,-0.8,1.4,3.7,0.25237535194482436
+GDP,continuous,10,0.32,12.91,,,0.001968806509945778,2.2699354412537676,-4.06,0.32,3.51,-0.39406820694532085
+Target,nominal,3,Graduate,49.93,794.0,0.0,,,,,,

@@ -1,0 +1,134 @@
+{
+  "B": [
+    {
+      "configuration": "B",
+      "ratio": 0.5,
+      "fit_rows": 2831,
+      "real_debtors": 322,
+      "synthetic_rows": 932,
+      "categorical_values_valid": true,
+      "checks": {
+        "any_fractional_count_or_rank": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.9892703862660944
+        },
+        "share_flagged_record_present": {
+          "real_debtor_rate": 0.9472049689440993,
+          "synthetic_rate": 0.9334763948497854
+        },
+        "approved_gt_enrolled_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.0
+        },
+        "completion_rate_mismatch_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.05632183908045977
+        },
+        "grade_flag_0_but_units_approved_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.0034482758620689655
+        },
+        "grade_flag_1_but_no_units_approved_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.013793103448275862
+        },
+        "approved_gt_enrolled_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.0
+        },
+        "completion_rate_mismatch_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.047126436781609195
+        },
+        "grade_flag_0_but_units_approved_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.008045977011494253
+        },
+        "grade_flag_1_but_no_units_approved_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.022988505747126436
+        }
+      }
+    },
+    {
+      "configuration": "B",
+      "ratio": 1.0,
+      "fit_rows": 2831,
+      "real_debtors": 322,
+      "synthetic_rows": 2187,
+      "categorical_values_valid": true,
+      "checks": {
+        "any_fractional_count_or_rank": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.9917695473251029
+        },
+        "share_flagged_record_present": {
+          "real_debtor_rate": 0.9472049689440993,
+          "synthetic_rate": 0.9446730681298583
+        },
+        "approved_gt_enrolled_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.0
+        },
+        "completion_rate_mismatch_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.05227492739593417
+        },
+        "grade_flag_0_but_units_approved_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.005324298160696999
+        },
+        "grade_flag_1_but_no_units_approved_1st": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.011132623426911906
+        },
+        "approved_gt_enrolled_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.0
+        },
+        "completion_rate_mismatch_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.05033881897386254
+        },
+        "grade_flag_0_but_units_approved_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.01016456921587609
+        },
+        "grade_flag_1_but_no_units_approved_2nd": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.01887705711519845
+        }
+      }
+    }
+  ],
+  "C": [
+    {
+      "configuration": "C",
+      "ratio": 0.5,
+      "fit_rows": 2831,
+      "real_debtors": 322,
+      "synthetic_rows": 932,
+      "categorical_values_valid": true,
+      "checks": {
+        "any_fractional_count_or_rank": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.8508583690987125
+        }
+      }
+    },
+    {
+      "configuration": "C",
+      "ratio": 1.0,
+      "fit_rows": 2831,
+      "real_debtors": 322,
+      "synthetic_rows": 2187,
+      "categorical_values_valid": true,
+      "checks": {
+        "any_fractional_count_or_rank": {
+          "real_debtor_rate": 0.0,
+          "synthetic_rate": 0.8582533150434385
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+feature,levels_in_train,levels_under_1pct,singleton_levels,onehot_width_min_freq_None,onehot_width_min_freq_10,onehot_width_min_freq_0.01,onehot_width_min_freq_0.02
+Marital Status,6,3,0,6,5,4,4
+Application mode,18,9,3,18,14,10,8
+Course,17,1,0,17,17,17,16
+Previous qualification,17,13,2,17,10,5,5
+Mother's qualification,29,21,6,29,11,9,7
+Father's qualification,33,26,10,33,12,8,7
+Mother's occupation,32,22,5,32,14,11,10
+Father's occupation,43,31,16,43,15,13,12

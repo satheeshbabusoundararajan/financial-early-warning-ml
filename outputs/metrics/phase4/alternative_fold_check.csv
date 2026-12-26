@@ -1,0 +1,9 @@
+configuration,model,setting,params,ap_mean_persisted_folds,ap_mean_alternative_folds,ap_std_alternative_folds
+B,random_forest,none,{},0.2561153114653704,0.2645432834005458,0.00661936030038753
+B,random_forest,tuned,"{""model__class_weight"": null, ""model__max_depth"": 10, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 5}",0.27417236421859287,0.2676366299825741,0.012791779676465904
+B,logistic_regression,none,{},0.2520934670030694,0.24714051453396588,0.033762148490678955
+B,logistic_regression,tuned,"{""model__C"": 0.1, ""model__class_weight"": ""balanced""}",0.2551837475436217,0.2450325220587986,0.029572625509491423
+C,gradient_boosting,none,{},0.2220319214058574,0.21535017131609405,0.021956401296936753
+C,gradient_boosting,tuned,"{""model__class_weight"": null, ""model__learning_rate"": 0.03, ""model__max_depth"": 2, ""model__min_samples_leaf"": 1, ""model__n_estimators"": 300}",0.23107646353202083,0.23743916336436954,0.03581956167618137
+C,logistic_regression,none,{},0.22070000864759573,0.21711925992673317,0.03625517716728288
+C,logistic_regression,tuned,"{""model__C"": 0.3, ""model__class_weight"": null}",0.22391188933311862,0.21925215022768413,0.036154895286016286

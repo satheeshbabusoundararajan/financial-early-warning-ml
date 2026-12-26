@@ -1,0 +1,21 @@
+experiment_id,feature,ap_drop_mean,ap_drop_fold_sd,folds_negative,rank,of_groups
+tuning|B|logistic_regression|tuned,Gender,-0.0007618883963534244,0.0031424730108656753,3,17.0,19
+tuning|B|logistic_regression|tuned,Age at enrollment,-0.002271324387333883,0.0025501217090848002,4,18.0,19
+tuning|B|logistic_regression|tuned,International,0.003871759287762817,0.002100160887457564,0,7.0,19
+tuning|B|logistic_regression|tuned,Marital Status,-0.002764082269445344,0.00535665288406862,3,19.0,19
+tuning|B|logistic_regression|tuned,Educational special needs,2.59723406737572e-05,0.00020328095708885825,3,15.0,19
+tuning|C|logistic_regression|tuned,Gender,-0.00027645238666363476,0.00040734877963810487,3,15.0,16
+tuning|C|logistic_regression|tuned,Age at enrollment,-0.0008495567316245403,0.009885989269032308,2,16.0,16
+tuning|C|logistic_regression|tuned,International,0.0034481796297161707,0.002808309779065517,0,9.0,16
+tuning|C|logistic_regression|tuned,Marital Status,0.0004895562741269127,0.0037140066170956295,1,12.0,16
+tuning|C|logistic_regression|tuned,Educational special needs,0.0001930479195579876,0.0005813103385933843,2,14.0,16
+tuning|B|random_forest|tuned,Gender,-0.001460662482386485,0.0021792750804324576,4,19.0,19
+tuning|B|random_forest|tuned,Age at enrollment,-0.0014139189135673079,0.013926798968784838,3,18.0,19
+tuning|B|random_forest|tuned,International,0.0012753826537008034,0.0012058030051414889,0,11.0,19
+tuning|B|random_forest|tuned,Marital Status,-0.0011903353008340196,0.0060271813145879516,3,17.0,19
+tuning|B|random_forest|tuned,Educational special needs,1.774871970474434e-05,9.475603588222685e-05,3,14.0,19
+tuning|C|gradient_boosting|tuned,Gender,-0.000633142495749297,0.0014157496599392998,1,16.0,16
+tuning|C|gradient_boosting|tuned,Age at enrollment,0.03440615346669797,0.026651990089358528,0,2.0,16
+tuning|C|gradient_boosting|tuned,International,-0.0004302130484827728,0.00629573351184956,2,15.0,16
+tuning|C|gradient_boosting|tuned,Marital Status,0.00128117702862257,0.0027380313068063947,1,12.0,16
+tuning|C|gradient_boosting|tuned,Educational special needs,-5.537730203583891e-05,0.00018178660047814176,2,13.0,16

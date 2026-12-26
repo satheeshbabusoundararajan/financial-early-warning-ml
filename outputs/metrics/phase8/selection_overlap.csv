@@ -1,0 +1,4 @@
+model_a,model_b,selected_a,selected_b,both,only_a,only_b,jaccard,debtors_both,debtors_only_a,debtors_only_b
+B_LR,C_LR,177,177,116,61,61,0.48739495798319327,35,14,10
+B_LR,CS_LR,177,177,112,65,65,0.4628099173553719,35,14,9
+C_LR,CS_LR,177,177,166,11,11,0.8829787234042553,43,2,1

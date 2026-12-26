@@ -1,0 +1,437 @@
+{
+  "raw_checksum": "a1b1a6531bbb93a5c7fdf0093b47172776652a4ffb12342fb79655c85b74801b",
+  "split_integrity": {
+    "checksum_matches_expected": true,
+    "row_count_matches": true,
+    "train_test_disjoint": true,
+    "train_test_cover_all_rows": true,
+    "fold_assignment_length_matches_train": true,
+    "every_fold_non_empty": true
+  },
+  "test_partition_sealed": true,
+  "development_rows": 3539,
+  "development_positives": 402,
+  "validation_rows_per_fold": {
+    "0": 708,
+    "1": 708,
+    "2": 708,
+    "3": 708,
+    "4": 707
+  },
+  "training_rows_per_fold": {
+    "0": 2831,
+    "1": 2831,
+    "2": 2831,
+    "3": 2831,
+    "4": 2832
+  },
+  "a_minus_tuition_equals_b": true,
+  "a_b_symmetric_difference": [
+    "Tuition fees up to date"
+  ],
+  "c_all_enrollment_time": true,
+  "c_excluded_later_or_undocumented": [
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Debtor",
+    "GDP",
+    "Inflation rate",
+    "Scholarship holder",
+    "Target",
+    "Tuition fees up to date",
+    "Unemployment rate"
+  ],
+  "unseen_category_behaviour": {
+    "case1_infrequent_group_exists": {
+      "fit_rows": 2831,
+      "infrequent_levels_by_feature": {
+        "Marital Status": [
+          3,
+          5,
+          6
+        ],
+        "Application mode": [
+          2,
+          5,
+          10,
+          15,
+          16,
+          26,
+          27,
+          53
+        ],
+        "Course": [
+          33
+        ],
+        "Previous qualification": [
+          2,
+          4,
+          5,
+          6,
+          9,
+          10,
+          14,
+          15,
+          38,
+          40,
+          42,
+          43
+        ],
+        "Mother's qualification": [
+          5,
+          6,
+          9,
+          10,
+          11,
+          12,
+          14,
+          18,
+          22,
+          26,
+          27,
+          29,
+          30,
+          35,
+          36,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "Father's qualification": [
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          18,
+          20,
+          22,
+          25,
+          26,
+          27,
+          29,
+          30,
+          35,
+          36,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "Mother's occupation": [
+          8,
+          10,
+          99,
+          122,
+          123,
+          131,
+          132,
+          134,
+          141,
+          143,
+          144,
+          151,
+          152,
+          171,
+          175,
+          191,
+          192,
+          193,
+          194
+        ],
+        "Father's occupation": [
+          99,
+          102,
+          103,
+          112,
+          121,
+          122,
+          132,
+          134,
+          135,
+          141,
+          144,
+          151,
+          152,
+          154,
+          161,
+          163,
+          171,
+          172,
+          174,
+          175,
+          181,
+          183,
+          192,
+          193,
+          194,
+          195
+        ]
+      },
+      "active_course_columns": [
+        "Course_infrequent_sklearn"
+      ],
+      "width_unchanged": true,
+      "no_error": true
+    },
+    "case1_unseen_to_infrequent": true,
+    "case2_no_infrequent_group": {
+      "fit_rows": 1358,
+      "course_infrequent_levels": null,
+      "active_course_columns": [],
+      "width_unchanged": true,
+      "no_error": true
+    },
+    "case2_unseen_all_zeros": true
+  },
+  "course_pooling_by_fold_config_C": {
+    "0": {
+      "course_infrequent": [
+        33
+      ],
+      "n_transformed_columns": 86
+    },
+    "1": {
+      "course_infrequent": [
+        33
+      ],
+      "n_transformed_columns": 86
+    },
+    "2": {
+      "course_infrequent": [
+        33
+      ],
+      "n_transformed_columns": 87
+    },
+    "3": {
+      "course_infrequent": [
+        33
+      ],
+      "n_transformed_columns": 85
+    },
+    "4": {
+      "course_infrequent": [
+        33
+      ],
+      "n_transformed_columns": 86
+    },
+    "all_development_rows (reference only)": {
+      "course_infrequent": [
+        33
+      ],
+      "n_transformed_columns": 85
+    }
+  },
+  "validation_codes_unseen_in_fold_training": [
+    {
+      "fold": 0,
+      "feature": "Application mode",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        57
+      ]
+    },
+    {
+      "fold": 0,
+      "feature": "Father's qualification",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        33
+      ]
+    },
+    {
+      "fold": 0,
+      "feature": "Mother's occupation",
+      "val_rows_with_unseen_code": 3,
+      "codes": [
+        125,
+        153,
+        173
+      ]
+    },
+    {
+      "fold": 0,
+      "feature": "Father's occupation",
+      "val_rows_with_unseen_code": 5,
+      "codes": [
+        101,
+        123,
+        124,
+        143,
+        153
+      ]
+    },
+    {
+      "fold": 1,
+      "feature": "Mother's qualification",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        44
+      ]
+    },
+    {
+      "fold": 1,
+      "feature": "Father's qualification",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        13
+      ]
+    },
+    {
+      "fold": 1,
+      "feature": "Mother's occupation",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        171
+      ]
+    },
+    {
+      "fold": 1,
+      "feature": "Father's occupation",
+      "val_rows_with_unseen_code": 4,
+      "codes": [
+        134,
+        154,
+        174,
+        195
+      ]
+    },
+    {
+      "fold": 2,
+      "feature": "Application mode",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        27
+      ]
+    },
+    {
+      "fold": 2,
+      "feature": "Previous qualification",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        5
+      ]
+    },
+    {
+      "fold": 2,
+      "feature": "Mother's qualification",
+      "val_rows_with_unseen_code": 2,
+      "codes": [
+        18,
+        22
+      ]
+    },
+    {
+      "fold": 2,
+      "feature": "Father's qualification",
+      "val_rows_with_unseen_code": 3,
+      "codes": [
+        18,
+        27,
+        35
+      ]
+    },
+    {
+      "fold": 2,
+      "feature": "Father's occupation",
+      "val_rows_with_unseen_code": 4,
+      "codes": [
+        121,
+        132,
+        151
+      ]
+    },
+    {
+      "fold": 3,
+      "feature": "Application mode",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        26
+      ]
+    },
+    {
+      "fold": 3,
+      "feature": "Previous qualification",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        14
+      ]
+    },
+    {
+      "fold": 3,
+      "feature": "Father's qualification",
+      "val_rows_with_unseen_code": 2,
+      "codes": [
+        20,
+        25
+      ]
+    },
+    {
+      "fold": 3,
+      "feature": "Mother's occupation",
+      "val_rows_with_unseen_code": 1,
+      "codes": [
+        131
+      ]
+    },
+    {
+      "fold": 3,
+      "feature": "Father's occupation",
+      "val_rows_with_unseen_code": 4,
+      "codes": [
+        102,
+        122,
+        141,
+        194
+      ]
+    },
+    {
+      "fold": 4,
+      "feature": "Mother's qualification",
+      "val_rows_with_unseen_code": 3,
+      "codes": [
+        14,
+        26,
+        27
+      ]
+    },
+    {
+      "fold": 4,
+      "feature": "Father's qualification",
+      "val_rows_with_unseen_code": 3,
+      "codes": [
+        10,
+        42,
+        44
+      ]
+    },
+    {
+      "fold": 4,
+      "feature": "Father's occupation",
+      "val_rows_with_unseen_code": 3,
+      "codes": [
+        161,
+        175
+      ]
+    }
+  ]
+}

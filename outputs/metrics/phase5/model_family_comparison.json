@@ -1,0 +1,39 @@
+{
+  "B": {
+    "logistic_regression": "tuning|B|logistic_regression|tuned",
+    "tree_model": "tuning|B|random_forest|tuned",
+    "n_groups": 19,
+    "spearman_rank_correlation": 0.8052631578947368,
+    "top5_overlap": [
+      "1st semester record (6 fields)",
+      "2nd semester record (6 fields)",
+      "Application mode",
+      "Previous qualification"
+    ],
+    "top5_lr_only": [
+      "Course"
+    ],
+    "top5_tree_only": [
+      "Mother's occupation"
+    ]
+  },
+  "C": {
+    "logistic_regression": "tuning|C|logistic_regression|tuned",
+    "tree_model": "tuning|C|gradient_boosting|tuned",
+    "n_groups": 16,
+    "spearman_rank_correlation": 0.4764705882352941,
+    "top5_overlap": [
+      "Course",
+      "Mother's occupation",
+      "Previous qualification"
+    ],
+    "top5_lr_only": [
+      "Application mode",
+      "Displaced"
+    ],
+    "top5_tree_only": [
+      "Age at enrollment",
+      "Father's occupation"
+    ]
+  }
+}

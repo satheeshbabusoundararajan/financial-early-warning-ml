@@ -1,0 +1,17 @@
+{
+  "raw_checksum": "a1b1a6531bbb93a5c7fdf0093b47172776652a4ffb12342fb79655c85b74801b",
+  "split_integrity": {
+    "checksum_matches_expected": true,
+    "row_count_matches": true,
+    "train_test_disjoint": true,
+    "train_test_cover_all_rows": true,
+    "fold_assignment_length_matches_train": true,
+    "every_fold_non_empty": true
+  },
+  "test_partition_sealed": true,
+  "test_rows_sealed": 885,
+  "development_rows": 3539,
+  "development_positives": 402,
+  "phase3_outputs_unchanged_vs_git": true,
+  "git_commit_at_run": "46cc8b5"
+}

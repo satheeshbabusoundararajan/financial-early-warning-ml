@@ -1,0 +1,47 @@
+feature,origin,measurement_type,availability,leakage_risk,sensitivity,in_A,in_B,in_C,in_clustering,exclusion_reason,depends_on
+Marital Status,raw,nominal,enrollment,low,protected_demographic,True,True,True,False,,
+Application mode,raw,nominal,enrollment,low,indirect_proxy,True,True,True,False,,
+Application order,raw,ordinal,enrollment,low,none,True,True,True,False,,
+Course,raw,nominal,enrollment,low,none,True,True,True,False,,
+Daytime/evening attendance,raw,binary,enrollment,low,none,False,False,False,True,Redundant: Deterministic function of Course (codes 8014 and 9991 are the evening programmes); Course retained,
+Previous qualification,raw,nominal,enrollment,low,none,True,True,True,False,,
+Previous qualification (grade),raw,continuous,enrollment,low,none,True,True,True,True,,
+Nacionality,raw,nominal,enrollment,low,protected_demographic,False,False,False,False,Redundant: International retained instead (association 0.997; 97.5% one level; 21 sparse codes). Loses distinctions between non-Portuguese nationalities; relevant to fairness analysis,
+Mother's qualification,raw,nominal,enrollment,low,sensitive_socioeconomic,True,True,True,False,,
+Father's qualification,raw,nominal,enrollment,low,sensitive_socioeconomic,True,True,True,False,,
+Mother's occupation,raw,nominal,enrollment,low,sensitive_socioeconomic,True,True,True,False,,
+Father's occupation,raw,nominal,enrollment,low,sensitive_socioeconomic,True,True,True,False,,
+Admission grade,raw,continuous,enrollment,low,none,True,True,True,True,,
+Displaced,raw,binary,enrollment,low,sensitive_socioeconomic,True,True,True,True,,
+Educational special needs,raw,binary,enrollment,low,protected_demographic,True,True,True,False,,
+Debtor,raw,binary,status_reference_date_undocumented,target,sensitive_financial,False,False,False,False,Prediction target,
+Tuition fees up to date,raw,binary,status_reference_date_undocumented,high,sensitive_financial,True,False,False,False,B/C: probable contemporaneous proxy of the target,
+Gender,raw,binary,enrollment,low,protected_demographic,True,True,True,False,,
+Scholarship holder,raw,binary,status_reference_date_undocumented,medium,sensitive_financial,True,True,False,False,C: undocumented reference date,
+Age at enrollment,raw,count,enrollment,low,protected_demographic,True,True,True,True,,
+International,raw,binary,enrollment,low,protected_demographic,True,True,True,False,,
+Curricular units 1st sem (credited),raw,count,end_sem1,medium,none,True,True,False,False,C: not available at enrollment (end_sem1),
+Curricular units 1st sem (enrolled),raw,count,end_sem1,medium,none,True,True,False,False,C: not available at enrollment (end_sem1),
+Curricular units 1st sem (evaluations),raw,count,end_sem1,medium,none,True,True,False,False,C: not available at enrollment (end_sem1),
+Curricular units 1st sem (approved),raw,count,end_sem1,medium,none,True,True,False,False,C: not available at enrollment (end_sem1),
+Curricular units 1st sem (grade),raw,continuous,end_sem1,medium,none,True,True,False,False,C: not available at enrollment (end_sem1),
+Curricular units 1st sem (without evaluations),raw,count,end_sem1,medium,none,True,True,False,False,C: not available at enrollment (end_sem1),
+Curricular units 2nd sem (credited),raw,count,end_sem2,medium,none,True,True,False,False,C: not available at enrollment (end_sem2),
+Curricular units 2nd sem (enrolled),raw,count,end_sem2,medium,none,True,True,False,False,C: not available at enrollment (end_sem2),
+Curricular units 2nd sem (evaluations),raw,count,end_sem2,medium,none,True,True,False,False,C: not available at enrollment (end_sem2),
+Curricular units 2nd sem (approved),raw,count,end_sem2,medium,none,True,True,False,False,C: not available at enrollment (end_sem2),
+Curricular units 2nd sem (grade),raw,continuous,end_sem2,medium,none,True,True,False,False,C: not available at enrollment (end_sem2),
+Curricular units 2nd sem (without evaluations),raw,count,end_sem2,medium,none,True,True,False,False,C: not available at enrollment (end_sem2),
+Unemployment rate,raw,continuous,enrollment_cohort,medium,none,False,False,False,False,Macroeconomic cohort proxy (author decision P7); sensitivity run S1 only,
+Inflation rate,raw,continuous,enrollment_cohort,medium,none,False,False,False,False,Macroeconomic cohort proxy (author decision P7); sensitivity run S1 only,
+GDP,raw,continuous,enrollment_cohort,medium,none,False,False,False,False,Macroeconomic cohort proxy (author decision P7); sensitivity run S1 only,
+Target,raw,nominal,end_of_programme,target_outcome,none,False,False,False,False,"Original dropout outcome, observed years after enrollment",
+academic_record_missing,derived,binary,end_sem2,medium,none,True,True,False,False,C: derived from later-observed semester records,Curricular units 1st sem (credited); Curricular units 1st sem (enrolled); Curricular units 1st sem (evaluations); Curricular units 1st sem (approved); Curricular units 1st sem (grade); Curricular units 1st sem (without evaluations); Curricular units 2nd sem (credited); Curricular units 2nd sem (enrolled); Curricular units 2nd sem (evaluations); Curricular units 2nd sem (approved); Curricular units 2nd sem (grade); Curricular units 2nd sem (without evaluations)
+grade_defined_1st_sem,derived,binary,end_sem1,medium,none,True,True,False,False,C: derived from later-observed semester records,Curricular units 1st sem (approved)
+grade_defined_2nd_sem,derived,binary,end_sem2,medium,none,True,True,False,False,C: derived from later-observed semester records,Curricular units 2nd sem (approved)
+completion_rate_1st_sem,derived,continuous,end_sem1,medium,none,True,True,False,True,C: derived from later-observed semester records,Curricular units 1st sem (approved); Curricular units 1st sem (enrolled); Curricular units 1st sem (without evaluations)
+completion_rate_2nd_sem,derived,continuous,end_sem2,medium,none,True,True,False,True,C: derived from later-observed semester records,Curricular units 2nd sem (approved); Curricular units 2nd sem (enrolled); Curricular units 2nd sem (without evaluations)
+completion_rate_change,derived,continuous,end_sem2,medium,none,True,True,False,False,C: derived from later-observed semester records,completion_rate_1st_sem; completion_rate_2nd_sem
+grade_change,derived,continuous,end_sem2,medium,none,True,True,False,False,C: derived from later-observed semester records,Curricular units 1st sem (grade); Curricular units 2nd sem (grade); Curricular units 1st sem (approved); Curricular units 2nd sem (approved)
+mother_higher_education,derived,binary,enrollment,low,sensitive_socioeconomic,False,False,False,True,Clustering only (compact socioeconomic summary),Mother's qualification
+father_higher_education,derived,binary,enrollment,low,sensitive_socioeconomic,False,False,False,True,Clustering only (compact socioeconomic summary),Father's qualification

@@ -1,0 +1,18 @@
+feature,documented_levels,observed_levels,undocumented_values,unused_documented_levels
+Marital Status,6,6,[],0
+Application mode,18,18,[],0
+Course,17,17,[],0
+Daytime/evening attendance,2,2,[],0
+Previous qualification,17,17,[],0
+Nacionality,21,21,[],0
+Mother's qualification,29,29,[],0
+Father's qualification,34,34,[],0
+Mother's occupation,32,32,[],0
+Father's occupation,46,46,[],0
+Displaced,2,2,[],0
+Educational special needs,2,2,[],0
+Debtor,2,2,[],0
+Tuition fees up to date,2,2,[],0
+Gender,2,2,[],0
+Scholarship holder,2,2,[],0
+International,2,2,[],0

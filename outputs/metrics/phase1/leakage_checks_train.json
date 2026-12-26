@@ -1,0 +1,42 @@
+{
+  "tuition_vs_debtor": {
+    "effect": 0.4034716709994074,
+    "statistic": 576.9490959739171,
+    "p_value": 1.7286912893805848e-127,
+    "dof": 1,
+    "pct_cells_expected_lt5": 0.0
+  },
+  "outcome_vs_debtor": {
+    "effect": 0.23642558477714307,
+    "statistic": 199.76433764353314,
+    "p_value": 4.185286958673256e-44,
+    "dof": 2,
+    "pct_cells_expected_lt5": 0.0
+  },
+  "tuition_vs_outcome": {
+    "effect": 0.4181853045396352,
+    "statistic": 620.7222371869925,
+    "p_value": 1.628841393751125e-135,
+    "dof": 2,
+    "pct_cells_expected_lt5": 0.0
+  },
+  "scholarship_vs_tuition": {
+    "effect": 0.1298936642039948,
+    "statistic": 60.69470170986715,
+    "p_value": 6.664928477104367e-15,
+    "dof": 1,
+    "pct_cells_expected_lt5": 0.0
+  },
+  "scholarship_vs_debtor": {
+    "effect": 0.06838740536096476,
+    "statistic": 17.546931379748557,
+    "p_value": 2.803027775865344e-05,
+    "dof": 1,
+    "pct_cells_expected_lt5": 0.0
+  },
+  "debtor_rate_if_no_2nd_sem_enrolment": {
+    "n": 156,
+    "rate": 0.12179487179487179,
+    "rate_otherwise": 0.1132131244457582
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "train_rows": 3539,
+  "academic_record_missing": 156,
+  "academic_record_missing_by_course": {
+    "171": 156
+  },
+  "course_171_in_train": 178,
+  "grade_undefined_1st_excl_missing": 411,
+  "grade_undefined_2nd_excl_missing": 535,
+  "nan_counts_after_builder_B": {
+    "Curricular units 1st sem (credited)": 156,
+    "Curricular units 1st sem (enrolled)": 156,
+    "Curricular units 1st sem (evaluations)": 156,
+    "Curricular units 1st sem (approved)": 156,
+    "Curricular units 1st sem (grade)": 567,
+    "Curricular units 1st sem (without evaluations)": 156,
+    "Curricular units 2nd sem (credited)": 156,
+    "Curricular units 2nd sem (enrolled)": 156,
+    "Curricular units 2nd sem (evaluations)": 156,
+    "Curricular units 2nd sem (approved)": 156,
+    "Curricular units 2nd sem (grade)": 691,
+    "Curricular units 2nd sem (without evaluations)": 156,
+    "completion_rate_1st_sem": 156,
+    "completion_rate_2nd_sem": 157,
+    "completion_rate_change": 157,
+    "grade_change": 722
+  },
+  "legitimate_zero_cells_raw_non_grade": 13474,
+  "legitimate_zero_cells_after_builder": 13474,
+  "legitimate_zeros_all_preserved": true,
+  "split_integrity": {
+    "checksum_matches_expected": true,
+    "row_count_matches": true,
+    "train_test_disjoint": true,
+    "train_test_cover_all_rows": true,
+    "fold_assignment_length_matches_train": true,
+    "every_fold_non_empty": true
+  }
+}

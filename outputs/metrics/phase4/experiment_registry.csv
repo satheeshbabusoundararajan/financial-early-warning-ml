@@ -1,0 +1,37 @@
+experiment_id,group,configuration,model,strategy,params,raw_features,cv_seconds
+imbalance|B|random_forest|none,imbalance,B,random_forest,none,{},29,2.55
+imbalance|B|random_forest|class_weight,imbalance,B,random_forest,class_weight,{},29,2.64
+imbalance|B|random_forest|ros_0.5,imbalance,B,random_forest,ros_0.5,{},29,2.79
+imbalance|B|random_forest|ros_1.0,imbalance,B,random_forest,ros_1.0,{},29,2.93
+imbalance|B|logistic_regression|none,imbalance,B,logistic_regression,none,{},29,0.31
+imbalance|B|logistic_regression|class_weight,imbalance,B,logistic_regression,class_weight,{},29,0.27
+imbalance|B|logistic_regression|ros_0.5,imbalance,B,logistic_regression,ros_0.5,{},29,0.35
+imbalance|B|logistic_regression|ros_1.0,imbalance,B,logistic_regression,ros_1.0,{},29,0.36
+imbalance|C|gradient_boosting|none,imbalance,C,gradient_boosting,none,{},16,1.73
+imbalance|C|gradient_boosting|class_weight,imbalance,C,gradient_boosting,class_weight,{},16,1.74
+imbalance|C|gradient_boosting|ros_0.5,imbalance,C,gradient_boosting,ros_0.5,{},16,2.24
+imbalance|C|gradient_boosting|ros_1.0,imbalance,C,gradient_boosting,ros_1.0,{},16,2.89
+imbalance|C|gradient_boosting|smotenc_0.5,imbalance,C,gradient_boosting,smotenc_0.5,{},16,3.1
+imbalance|C|gradient_boosting|smotenc_1.0,imbalance,C,gradient_boosting,smotenc_1.0,{},16,4.37
+imbalance|C|logistic_regression|none,imbalance,C,logistic_regression,none,{},16,0.14
+imbalance|C|logistic_regression|class_weight,imbalance,C,logistic_regression,class_weight,{},16,0.14
+imbalance|C|logistic_regression|ros_0.5,imbalance,C,logistic_regression,ros_0.5,{},16,0.2
+imbalance|C|logistic_regression|ros_1.0,imbalance,C,logistic_regression,ros_1.0,{},16,0.21
+imbalance|C|logistic_regression|smotenc_0.5,imbalance,C,logistic_regression,smotenc_0.5,{},16,0.85
+imbalance|C|logistic_regression|smotenc_1.0,imbalance,C,logistic_regression,smotenc_1.0,{},16,1.17
+tuning|B|random_forest|tuned,tuning,B,random_forest,tuned,"{""model__class_weight"": null, ""model__max_depth"": 10, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 5}",29,2.58
+tuning|B|logistic_regression|tuned,tuning,B,logistic_regression,tuned,"{""model__C"": 0.1, ""model__class_weight"": ""balanced""}",29,0.23
+tuning|C|gradient_boosting|tuned,tuning,C,gradient_boosting,tuned,"{""model__class_weight"": null, ""model__learning_rate"": 0.03, ""model__max_depth"": 2, ""model__min_samples_leaf"": 1, ""model__n_estimators"": 300}",16,3.35
+tuning|C|logistic_regression|tuned,tuning,C,logistic_regression,tuned,"{""model__C"": 0.3, ""model__class_weight"": null}",16,0.13
+sensitivity|S1_B_with_macro|logistic_regression|none,sensitivity,S1_B_with_macro,logistic_regression,none,{},32,0.27
+sensitivity|S1_C_with_macro|logistic_regression|none,sensitivity,S1_C_with_macro,logistic_regression,none,{},19,0.15
+sensitivity|S2_C_without_sensitive|logistic_regression|none,sensitivity,S2_C_without_sensitive,logistic_regression,none,{},11,0.12
+sensitivity|S3_B_original_zeros|logistic_regression|none,sensitivity,S3_B_original_zeros,logistic_regression,none,{},29,0.23
+sensitivity|S4_B_no_engineered|logistic_regression|none,sensitivity,S4_B_no_engineered,logistic_regression,none,{},29,0.22
+sensitivity|S5_B_without_scholarship|logistic_regression|none,sensitivity,S5_B_without_scholarship,logistic_regression,none,{},28,0.25
+sensitivity|S1_B_with_macro|random_forest|none,sensitivity,S1_B_with_macro,random_forest,none,{},32,2.44
+sensitivity|S3_B_original_zeros|random_forest|none,sensitivity,S3_B_original_zeros,random_forest,none,{},29,2.4
+sensitivity|S4_B_no_engineered|random_forest|none,sensitivity,S4_B_no_engineered,random_forest,none,{},29,2.42
+sensitivity|S5_B_without_scholarship|random_forest|none,sensitivity,S5_B_without_scholarship,random_forest,none,{},28,2.53
+sensitivity|S1_C_with_macro|gradient_boosting|none,sensitivity,S1_C_with_macro,gradient_boosting,none,{},19,1.9
+sensitivity|S2_C_without_sensitive|gradient_boosting|none,sensitivity,S2_C_without_sensitive,gradient_boosting,none,{},11,1.5

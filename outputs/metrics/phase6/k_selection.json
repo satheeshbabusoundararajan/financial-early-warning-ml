@@ -1,0 +1,28 @@
+{
+  "selected_k": 4,
+  "best_silhouette_k": 4,
+  "eligible_k": [
+    2,
+    3,
+    4
+  ],
+  "rule": {
+    "min_share": 0.05,
+    "min_init_ari": 0.9,
+    "min_subsample_ari": 0.8,
+    "max_k": 6,
+    "silhouette_tolerance": 0.01
+  },
+  "features": [
+    "completion_rate_1st_sem",
+    "completion_rate_2nd_sem",
+    "Admission grade",
+    "Previous qualification (grade)",
+    "Displaced",
+    "Daytime/evening attendance",
+    "mother_higher_education",
+    "father_higher_education"
+  ],
+  "recorded_at_utc": "2026-12-11T20:07:14.617153+00:00",
+  "outcome_information_used": false
+}

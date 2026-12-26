@@ -1,0 +1,23 @@
+{
+ "verified_utc": "2026-12-11T20:34:12.371855+00:00",
+ "git_head": "717909e1e8c8f023f454de428b5b14634e98e275",
+ "tables_identical": {
+  "final_fit_records": true,
+  "test_predictions": true,
+  "test_metrics_default_threshold": true,
+  "test_policy_metrics": true,
+  "bootstrap_intervals": true,
+  "bootstrap_paired_differences": true,
+  "subgroup_metrics_top20": true,
+  "test_cluster_assignments": true,
+  "cluster_profiles_dev_vs_test": true,
+  "cluster_validation": true,
+  "cluster_top20_selection": true,
+  "case_summaries": true,
+  "case_contributions": true,
+  "case_error_analysis_log": true,
+  "development_vs_test": true,
+  "development_references": true
+ },
+ "all_identical": true
+}

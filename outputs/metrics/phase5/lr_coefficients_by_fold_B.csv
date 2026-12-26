@@ -1,0 +1,531 @@
+column,source,kind,level,fold,coef,training_sd_original_units,share_of_training_rows,is_reference,contrast,reference_level
+Marital Status_1,Marital Status,nominal,1,0,-0.08440919414895473,,0.886612504415401,True,0.0,1
+Marital Status_2,Marital Status,nominal,2,0,-0.04744644938193839,,0.08230307311903921,False,0.03696274476701634,1
+Marital Status_4,Marital Status,nominal,4,0,0.03436307895819238,,0.02260685270222536,False,0.11877227310714711,1
+Marital Status_infrequent_sklearn,Marital Status,nominal,infrequent (pooled),0,0.06433463190182544,,0.008477569763334511,False,0.14874382605078018,1
+Application mode_1,Application mode,nominal,1,0,-0.3326757331772352,,0.3874955845990816,True,0.0,1
+Application mode_7,Application mode,nominal,7,0,0.03245012682769281,,0.032144118685976684,False,0.365125860004928,1
+Application mode_17,Application mode,nominal,17,0,-0.039890926527939664,,0.19957612151183327,False,0.2927848066492955,1
+Application mode_18,Application mode,nominal,18,0,-0.0064738732887058646,,0.025785941363475805,False,0.32620185988852934,1
+Application mode_39,Application mode,nominal,39,0,0.4043485553468279,,0.17167078770752384,False,0.7370242885240631,1
+Application mode_42,Application mode,nominal,42,0,-0.5639665661762641,,0.018368067820558106,False,-0.23129083299902886,1
+Application mode_43,Application mode,nominal,43,0,-0.2809654982534464,,0.07347227128223242,False,0.05171023492378879,1
+Application mode_44,Application mode,nominal,44,0,-0.009095131267379122,,0.04521370540445072,False,0.3235806019098561,1
+Application mode_51,Application mode,nominal,51,0,0.6363162849260867,,0.013069586718474038,False,0.9689920181033219,1
+Application mode_infrequent_sklearn,Application mode,nominal,infrequent (pooled),0,0.126794828919487,,0.0332038149063935,False,0.4594705620967222,1
+Course_171,Course,nominal,171,0,0.55178187439309,,0.04980572235959025,False,0.979263244451681,9500
+Course_8014,Course,nominal,8014,0,-0.05566198147953749,,0.05192511480042388,False,0.3718193885790535,9500
+Course_9003,Course,nominal,9003,0,0.36147132677155935,,0.04521370540445072,False,0.7889526968301503,9500
+Course_9070,Course,nominal,9070,0,-0.23249408265823043,,0.05298481102084069,False,0.19498728740036056,9500
+Course_9085,Course,nominal,9085,0,-0.4643017185535115,,0.07064641469445426,False,-0.036820348494920496,9500
+Course_9119,Course,nominal,9119,0,0.2674181500557105,,0.03991522430236665,False,0.6948995201143016,9500
+Course_9130,Course,nominal,9130,0,0.321751727657044,,0.03285058283292123,False,0.749233097715635,9500
+Course_9147,Course,nominal,9147,0,-0.07991756105301458,,0.0787707523843165,False,0.34756380900557643,9500
+Course_9238,Course,nominal,9238,0,0.2012472382721478,,0.08442246555987283,False,0.6287286083307388,9500
+Course_9254,Course,nominal,9254,0,-0.2539411012814505,,0.05757682797598022,False,0.17354026877714052,9500
+Course_9500,Course,nominal,9500,0,-0.427481370058591,,0.1720240197809961,True,0.0,9500
+Course_9556,Course,nominal,9556,0,-0.6439350386681477,,0.016955139526669022,False,-0.21645366860955673,9500
+Course_9670,Course,nominal,9670,0,0.2813449992507915,,0.06110914871070293,False,0.7088263693093825,9500
+Course_9773,Course,nominal,9773,0,0.3183604828844362,,0.0738255033557047,False,0.7458418529430272,9500
+Course_9853,Course,nominal,9853,0,0.16610570187437176,,0.04697986577181208,False,0.5935870719329628,9500
+Course_9991,Course,nominal,9991,0,-0.503008538120723,,0.062168844931119745,False,-0.075527168062132,9500
+Course_infrequent_sklearn,Course,nominal,infrequent (pooled),0,0.1581019580431794,,0.00282585658777817,False,0.5855833281017704,9500
+Previous qualification_1,Previous qualification,nominal,1,0,-0.20063394806494106,,0.838572942423172,True,0.0,1
+Previous qualification_3,Previous qualification,nominal,3,0,-0.4451651605615263,,0.028611797951253973,False,-0.24453121249658522,1
+Previous qualification_12,Previous qualification,nominal,12,0,0.052417023672502276,,0.010243730130695867,False,0.25305097173744334,1
+Previous qualification_19,Previous qualification,nominal,19,0,0.5138442336973591,,0.0381490639350053,False,0.7144781817623002,1
+Previous qualification_39,Previous qualification,nominal,39,0,-0.0408017258706024,,0.047333097845284354,False,0.15983222219433865,1
+Previous qualification_infrequent_sklearn,Previous qualification,nominal,infrequent (pooled),0,0.08718164445633328,,0.037089367714588484,False,0.2878155925212743,1
+Mother's qualification_1,Mother's qualification,nominal,1,0,0.08633565869996264,,0.23454609678558813,True,0.0,1
+Mother's qualification_2,Mother's qualification,nominal,2,0,-0.2575808568943511,,0.021193924408336277,False,-0.34391651559431374,1
+Mother's qualification_3,Mother's qualification,nominal,3,0,-0.18787952081474665,,0.10031790886612504,False,-0.2742151795147093,1
+Mother's qualification_4,Mother's qualification,nominal,4,0,-0.11422881486882476,,0.01095019427764041,False,-0.2005644735687874,1
+Mother's qualification_19,Mother's qualification,nominal,19,0,0.11628992895392332,,0.22288943836100317,False,0.029954270253960677,1
+Mother's qualification_34,Mother's qualification,nominal,34,0,-0.16238747322896088,,0.032497350759448956,False,-0.24872313192892354,1
+Mother's qualification_37,Mother's qualification,nominal,37,0,0.18204530088035797,,0.2214765100671141,False,0.09570964218039534,1
+Mother's qualification_38,Mother's qualification,nominal,38,0,-0.05035656976944902,,0.1253973860826563,False,-0.13669222846941165,1
+Mother's qualification_infrequent_sklearn,Mother's qualification,nominal,infrequent (pooled),0,0.3546044143712126,,0.0307311903920876,False,0.26826875567124997,1
+Father's qualification_1,Father's qualification,nominal,1,0,0.05927753000889855,,0.199222889438361,False,0.07469054551326622,37
+Father's qualification_2,Father's qualification,nominal,2,0,-0.3178191033329017,,0.015542211232779936,False,-0.302406087828534,37
+Father's qualification_3,Father's qualification,nominal,3,0,0.45588282022868776,,0.06499470151889791,False,0.47129583573305545,37
+Father's qualification_19,Father's qualification,nominal,19,0,0.05603692811969744,,0.21476510067114093,False,0.07144994362406511,37
+Father's qualification_34,Father's qualification,nominal,34,0,-0.2175896471383991,,0.028611797951253973,False,-0.20217663163403143,37
+Father's qualification_37,Father's qualification,nominal,37,0,-0.015413015504367664,,0.2716354645001766,True,0.0,37
+Father's qualification_38,Father's qualification,nominal,38,0,0.09495925160395233,,0.16425291416460613,False,0.11037226710831999,37
+Father's qualification_infrequent_sklearn,Father's qualification,nominal,infrequent (pooled),0,-0.14849269665644385,,0.04097492052278347,False,-0.1330796811520762,37
+Mother's occupation_0,Mother's occupation,nominal,0,0,-0.2285996117144395,,0.03285058283292123,False,-0.322958910866747,9
+Mother's occupation_1,Mother's occupation,nominal,1,0,0.09346205584787624,,0.023313316849169905,False,-0.0008972433044312639,9
+Mother's occupation_2,Mother's occupation,nominal,2,0,0.06292300960816118,,0.07665135994348286,False,-0.03143628954414633,9
+Mother's occupation_3,Mother's occupation,nominal,3,0,-0.013240962872180066,,0.07735782409042741,False,-0.10760026202448758,9
+Mother's occupation_4,Mother's occupation,nominal,4,0,-0.23386595403519905,,0.18120805369127516,False,-0.32822525318750656,9
+Mother's occupation_5,Mother's occupation,nominal,5,0,0.17712518597566393,,0.12504415400918403,False,0.08276588682335642,9
+Mother's occupation_6,Mother's occupation,nominal,6,0,0.11887068735922249,,0.021193924408336277,False,0.02451138820691498,9
+Mother's occupation_7,Mother's occupation,nominal,7,0,-0.354086918222832,,0.062168844931119745,False,-0.4484462173751395,9
+Mother's occupation_9,Mother's occupation,nominal,9,0,0.09435929915230751,,0.3546450017661604,True,0.0,9
+Mother's occupation_90,Mother's occupation,nominal,90,0,-0.4820339694209541,,0.015895443306252206,False,-0.5763932685732616,9
+Mother's occupation_infrequent_sklearn,Mother's occupation,nominal,infrequent (pooled),0,0.7319292456514984,,0.02967149417167079,False,0.6375699464991909,9
+Father's occupation_0,Father's occupation,nominal,0,0,-0.1903347358131121,,0.028611797951253973,False,-0.18704916620664366,9
+Father's occupation_1,Father's occupation,nominal,1,0,-0.09501346802840453,,0.03179088661250441,False,-0.09172789842193609,9
+Father's occupation_2,Father's occupation,nominal,2,0,-0.2836211936133114,,0.04486047333097845,False,-0.280335624006843,9
+Father's occupation_3,Father's occupation,nominal,3,0,-0.1007664408141927,,0.08583539385376192,False,-0.09748087120772425,9
+Father's occupation_4,Father's occupation,nominal,4,0,-0.33140792222936816,,0.08830801836806781,False,-0.32812235262289974,9
+Father's occupation_5,Father's occupation,nominal,5,0,-0.10026702965143165,,0.11621335217237726,False,-0.0969814600449632,9
+Father's occupation_6,Father's occupation,nominal,6,0,0.35665731070221984,,0.057223595902507945,False,0.35994288030868826,9
+Father's occupation_7,Father's occupation,nominal,7,0,0.15081648649323548,,0.1416460614623808,False,0.15410205609970393,9
+Father's occupation_8,Father's occupation,nominal,8,0,0.22658875047151655,,0.07276580713528788,False,0.229874320077985,9
+Father's occupation_9,Father's occupation,nominal,9,0,-0.0032855696064684413,,0.23172024019780996,True,0.0,9
+Father's occupation_10,Father's occupation,nominal,10,0,-0.17001465536667698,,0.06075591663723066,False,-0.16672908576020853,9
+Father's occupation_90,Father's occupation,nominal,90,0,0.010016767860567695,,0.015188979159307664,False,0.013302337467036136,9
+Father's occupation_infrequent_sklearn,Father's occupation,nominal,infrequent (pooled),0,0.4974737669245505,,0.02507947721653126,False,0.5007593365310189,9
+Displaced,Displaced,binary,,0,-0.2028054062426899,,0.557400211939244,False,,
+Educational special needs,Educational special needs,binary,,0,0.06644450106414594,,0.010596962204168139,False,,
+Gender,Gender,binary,,0,-0.13116205553151558,,0.3458141999293536,False,,
+Scholarship holder,Scholarship holder,binary,,0,-0.11225302256123454,,0.25362062875309077,False,,
+International,International,binary,,0,0.24444147617003276,,0.02401978099611445,False,,
+academic_record_missing,academic_record_missing,binary,,0,0.36464478285083085,,0.04380077711056164,False,,
+grade_defined_1st_sem,grade_defined_1st_sem,binary,,0,0.10273527177953912,,0.8428117273048393,False,,
+grade_defined_2nd_sem,grade_defined_2nd_sem,binary,,0,0.0011475194355738498,,0.8113740727658071,False,,
+Application order,Application order,numeric,,0,-0.05947447403273787,1.3289694760489292,,False,,
+Previous qualification (grade),Previous qualification (grade),numeric,,0,-0.11253412508175156,13.219871337410657,,False,,
+Admission grade,Admission grade,numeric,,0,0.07037595157839756,14.593954206133027,,False,,
+Age at enrollment,Age at enrollment,numeric,,0,-0.1510036527915684,7.669988404303322,,False,,
+Curricular units 1st sem (credited),Curricular units 1st sem (credited),numeric,,0,0.23786669620730577,2.4350915296989504,,False,,
+Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),numeric,,0,0.22333949882894602,2.1580582790029825,,False,,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),numeric,,0,0.10930414973748702,3.779233701329149,,False,,
+Curricular units 1st sem (approved),Curricular units 1st sem (approved),numeric,,0,-0.41605640905008334,2.9261976502243368,,False,,
+Curricular units 1st sem (grade),Curricular units 1st sem (grade),numeric,,0,-0.010254136752712617,1.2448557596450331,,False,,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),numeric,,0,-0.22213048334776495,0.6527017627460219,,False,,
+Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),numeric,,0,0.14729443149651233,1.9565000657169485,,False,,
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (enrolled),numeric,,0,-0.12736509083472186,1.795806154058076,,False,,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (evaluations),numeric,,0,0.05234926398518184,3.461681817190679,,False,,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (approved),numeric,,0,-0.3485622460757273,2.84348435995504,,False,,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),numeric,,0,-0.02775819885768253,1.240035524634621,,False,,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),numeric,,0,0.18563013766691283,0.6951921302562206,,False,,
+completion_rate_1st_sem,completion_rate_1st_sem,numeric,,0,0.056153535788466505,0.3298847398605072,,False,,
+completion_rate_2nd_sem,completion_rate_2nd_sem,numeric,,0,-0.0421206527772904,0.3522535438737058,,False,,
+completion_rate_change,completion_rate_change,numeric,,0,-0.12958213242782923,0.19018629386179947,,False,,
+grade_change,grade_change,numeric,,0,-0.10135966887787,0.9576937105882729,,False,,
+Marital Status_1,Marital Status,nominal,1,1,0.08499105456487513,,0.8915577534440127,True,0.0,1
+Marital Status_2,Marital Status,nominal,2,1,-0.1610344172799317,,0.0798304486047333,False,-0.24602547184480683,1
+Marital Status_4,Marital Status,nominal,4,1,0.10724510386628772,,0.019780996114447193,False,0.022254049301412587,1
+Marital Status_infrequent_sklearn,Marital Status,nominal,infrequent (pooled),1,-0.03269161420540029,,0.008830801836806783,False,-0.11768266877027542,1
+Application mode_1,Application mode,nominal,1,1,-0.02206049649556619,,0.3878488166725539,True,0.0,1
+Application mode_7,Application mode,nominal,7,1,-0.26294759645779137,,0.03002472624514306,False,-0.24088709996222518,1
+Application mode_17,Application mode,nominal,17,1,-0.012912137990256319,,0.19710349699752738,False,0.009148358505309873,1
+Application mode_18,Application mode,nominal,18,1,-0.034488880016020095,,0.025432709290003533,False,-0.012428383520453903,1
+Application mode_39,Application mode,nominal,39,1,0.45336321994031664,,0.17308371600141292,False,0.4754237164358828,1
+Application mode_42,Application mode,nominal,42,1,-0.6202575904223224,,0.01942776404097492,False,-0.5981970939267562,1
+Application mode_43,Application mode,nominal,43,1,-0.17984580611674897,,0.07488519957612151,False,-0.15778530962118278,1
+Application mode_44,Application mode,nominal,44,1,-0.09751934873011535,,0.04697986577181208,False,-0.07545885223454915,1
+Application mode_51,Application mode,nominal,51,1,0.6802963015314049,,0.012716354645001766,False,0.702356798026971,1
+Application mode_infrequent_sklearn,Application mode,nominal,infrequent (pooled),1,0.09488246170293028,,0.032497350759448956,False,0.11694295819849648,1
+Course_171,Course,nominal,171,1,0.41633218602743033,,0.050512186506534794,False,0.8964878073467982,9500
+Course_8014,Course,nominal,8014,1,0.0385322464623206,,0.04980572235959025,False,0.5186878677816885,9500
+Course_9003,Course,nominal,9003,1,0.20894507197404794,,0.04627340162486754,False,0.6891006932934158,9500
+Course_9070,Course,nominal,9070,1,-0.21171730066809405,,0.05545743553514659,False,0.2684383206512738,9500
+Course_9085,Course,nominal,9085,1,-0.2916949110872355,,0.07559166372306605,False,0.1884607102321324,9500
+Course_9119,Course,nominal,9119,1,0.4113128724521693,,0.03638290356764394,False,0.8914684937715371,9500
+Course_9130,Course,nominal,9130,1,0.3102360483404371,,0.03179088661250441,False,0.790391669659805,9500
+Course_9147,Course,nominal,9147,1,-0.2476282316684233,,0.08583539385376192,False,0.2325273896509446,9500
+Course_9238,Course,nominal,9238,1,0.38800213010841667,,0.07841752031084423,False,0.8681577514277845,9500
+Course_9254,Course,nominal,9254,1,-0.4619835416189271,,0.054044507241257506,False,0.018172079700440824,9500
+Course_9500,Course,nominal,9500,1,-0.4801556213193679,,0.17873542917696927,True,0.0,9500
+Course_9556,Course,nominal,9556,1,-0.3698461577084396,,0.01907453196750265,False,0.1103094636109283,9500
+Course_9670,Course,nominal,9670,1,0.3428311437787964,,0.06110914871070293,False,0.8229867650981644,9500
+Course_9773,Course,nominal,9773,1,0.11811851766903941,,0.07205934298834334,False,0.5982741389884073,9500
+Course_9853,Course,nominal,9853,1,0.20194065830608213,,0.04203461674320028,False,0.68209627962545,9500
+Course_9991,Course,nominal,9991,1,-0.6036934895750334,,0.06075591663723066,False,-0.12353786825566554,9500
+Course_infrequent_sklearn,Course,nominal,infrequent (pooled),1,0.22897850547261295,,0.0021193924408336277,False,0.7091341267919808,9500
+Previous qualification_1,Previous qualification,nominal,1,1,-0.17431341412567458,,0.838572942423172,True,0.0,1
+Previous qualification_3,Previous qualification,nominal,3,1,-0.4024961564649887,,0.02719886965736489,False,-0.22818274233931413,1
+Previous qualification_19,Previous qualification,nominal,19,1,0.6585820935930524,,0.03850229600847757,False,0.832895507718727,1
+Previous qualification_39,Previous qualification,nominal,39,1,-0.13599998549554415,,0.04980572235959025,False,0.03831342863013043,1
+Previous qualification_infrequent_sklearn,Previous qualification,nominal,infrequent (pooled),1,0.05273758943898567,,0.045920169551395267,False,0.22705100356466024,1
+Mother's qualification_1,Mother's qualification,nominal,1,1,0.3410512530093418,,0.23701872129989404,True,0.0,1
+Mother's qualification_2,Mother's qualification,nominal,2,1,0.011041933305637939,,0.020840692334864006,False,-0.33000931970370384,1
+Mother's qualification_3,Mother's qualification,nominal,3,1,-0.3682658753607723,,0.10279053338043094,False,-0.7093171283701141,1
+Mother's qualification_4,Mother's qualification,nominal,4,1,-0.14003323064111642,,0.010243730130695867,False,-0.4810844836504582,1
+Mother's qualification_19,Mother's qualification,nominal,19,1,0.21776641895446047,,0.21617802896503002,False,-0.12328483405488133,1
+Mother's qualification_34,Mother's qualification,nominal,34,1,-0.23294990742657043,,0.034263511126810316,False,-0.5740011604359122,1
+Mother's qualification_37,Mother's qualification,nominal,37,1,0.050702727251886466,,0.22218297421405864,False,-0.29034852575745534,1
+Mother's qualification_38,Mother's qualification,nominal,38,1,-0.09563959741262652,,0.12433768986223949,False,-0.4366908504219683,1
+Mother's qualification_infrequent_sklearn,Mother's qualification,nominal,infrequent (pooled),1,0.21483640526559025,,0.032144118685976684,False,-0.12621484774375155,1
+Father's qualification_1,Father's qualification,nominal,1,1,-0.06718464770941429,,0.20028258565877782,False,0.03478102172809619,37
+Father's qualification_2,Father's qualification,nominal,2,1,-0.3091160353941208,,0.01377605086541858,False,-0.20715036595661032,37
+Father's qualification_3,Father's qualification,nominal,3,1,0.34416105744451686,,0.06746732603320381,False,0.44612672688202737,37
+Father's qualification_4,Father's qualification,nominal,4,1,0.2550706695760422,,0.010243730130695867,False,0.3570363390135527,37
+Father's qualification_19,Father's qualification,nominal,19,1,-0.07749685307737526,,0.21299894030377958,False,0.024468816360135218,37
+Father's qualification_34,Father's qualification,nominal,34,1,-0.05512330139884253,,0.03037795831861533,False,0.04684236803866795,37
+Father's qualification_37,Father's qualification,nominal,37,1,-0.10196566943751048,,0.27128223242670435,True,0.0,37
+Father's qualification_38,Father's qualification,nominal,38,1,0.04183720986563806,,0.1610738255033557,False,0.14380287930314856,37
+Father's qualification_infrequent_sklearn,Father's qualification,nominal,infrequent (pooled),1,-0.03167230292310254,,0.032497350759448956,False,0.07029336651440794,37
+Mother's occupation_0,Mother's occupation,nominal,0,1,-0.3978005431387692,,0.033910279053338044,False,-0.469009930515216,9
+Mother's occupation_1,Mother's occupation,nominal,1,1,-0.0344064712026318,,0.022960084775697633,False,-0.1056158585790786,9
+Mother's occupation_2,Mother's occupation,nominal,2,1,0.20995858519569494,,0.07559166372306605,False,0.13874919781924813,9
+Mother's occupation_3,Mother's occupation,nominal,3,1,0.1358848252447376,,0.07453196750264925,False,0.0646754378682908,9
+Mother's occupation_4,Mother's occupation,nominal,4,1,-0.23980444058338146,,0.178382197103497,False,-0.31101382795982824,9
+Mother's occupation_5,Mother's occupation,nominal,5,1,0.018753028035200278,,0.12433768986223949,False,-0.052456359341246525,9
+Mother's occupation_6,Mother's occupation,nominal,6,1,0.02896519436584153,,0.020487460261391734,False,-0.04224419301060527,9
+Mother's occupation_7,Mother's occupation,nominal,7,1,-0.2587978212495123,,0.05969622041681385,False,-0.3300072086259591,9
+Mother's occupation_9,Mother's occupation,nominal,9,1,0.0712093873764468,,0.35923701872129987,True,0.0,9
+Mother's occupation_90,Mother's occupation,nominal,90,1,-0.18335834220925112,,0.018014835747085834,False,-0.25456772958569795,9
+Mother's occupation_infrequent_sklearn,Mother's occupation,nominal,infrequent (pooled),1,0.6479067251114556,,0.03285058283292123,False,0.5766973377350089,9
+Father's occupation_0,Father's occupation,nominal,0,1,-0.1729659762000653,,0.03002472624514306,False,-0.1747286619611944,9
+Father's occupation_1,Father's occupation,nominal,1,1,-0.09781373901033101,,0.028965030024726245,False,-0.09957642477146013,9
+Father's occupation_2,Father's occupation,nominal,2,1,-0.057753300268219676,,0.050865418580007066,False,-0.05951598602934879,9
+Father's occupation_3,Father's occupation,nominal,3,1,0.02467670864819932,,0.08583539385376192,False,0.022914022887070208,9
+Father's occupation_4,Father's occupation,nominal,4,1,-0.22570844616488073,,0.08512892970681737,False,-0.22747113192600985,9
+Father's occupation_5,Father's occupation,nominal,5,1,-0.17172827710723143,,0.11868597668668315,False,-0.17349096286836055,9
+Father's occupation_6,Father's occupation,nominal,6,1,0.28612973447258655,,0.053691275167785234,False,0.28436704871145746,9
+Father's occupation_7,Father's occupation,nominal,7,1,-0.12956266310307543,,0.1451783821971035,False,-0.13132534886420455,9
+Father's occupation_8,Father's occupation,nominal,8,1,0.021826014481222292,,0.07099964676792653,False,0.020063328720093178,9
+Father's occupation_9,Father's occupation,nominal,9,1,0.0017626857611291128,,0.23066054397739313,True,0.0,9
+Father's occupation_10,Father's occupation,nominal,10,1,-0.22947354012393634,,0.05969622041681385,False,-0.23123622588506546,9
+Father's occupation_90,Father's occupation,nominal,90,1,0.14303785448162942,,0.015542211232779936,False,0.1412751687205003,9
+Father's occupation_infrequent_sklearn,Father's occupation,nominal,infrequent (pooled),1,0.6060830710788043,,0.02472624514305899,False,0.6043203853176752,9
+Displaced,Displaced,binary,,1,-0.2527627524427306,,0.5471564818085483,False,,
+Educational special needs,Educational special needs,binary,,1,0.06161199548512887,,0.012009890498057224,False,,
+Gender,Gender,binary,,1,-0.2657970488578788,,0.3440480395619922,False,,
+Scholarship holder,Scholarship holder,binary,,1,-0.24759493156596984,,0.25397386082656304,False,,
+International,International,binary,,1,0.4400891232580598,,0.025432709290003533,False,,
+academic_record_missing,academic_record_missing,binary,,1,0.19464164249976118,,0.04415400918403391,False,,
+grade_defined_1st_sem,grade_defined_1st_sem,binary,,1,-0.01671514583231484,,0.8382197103496998,False,,
+grade_defined_2nd_sem,grade_defined_2nd_sem,binary,,1,-0.0825404504401823,,0.8032497350759449,False,,
+Application order,Application order,numeric,,1,-0.09925700816062587,1.3080721196702214,,False,,
+Previous qualification (grade),Previous qualification (grade),numeric,,1,-0.11958984946342646,13.317969272579408,,False,,
+Admission grade,Admission grade,numeric,,1,0.08775970725631523,14.4787161751021,,False,,
+Age at enrollment,Age at enrollment,numeric,,1,-0.043688829682869204,7.600708288288266,,False,,
+Curricular units 1st sem (credited),Curricular units 1st sem (credited),numeric,,1,0.24896202108399046,2.3187750971663896,,False,,
+Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),numeric,,1,-0.08568961477477337,2.107605514066746,,False,,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),numeric,,1,0.09014368472003784,3.8885600257130806,,False,,
+Curricular units 1st sem (approved),Curricular units 1st sem (approved),numeric,,1,-0.300381781715675,2.9116004689609265,,False,,
+Curricular units 1st sem (grade),Curricular units 1st sem (grade),numeric,,1,0.0914958355935163,1.2284838361892445,,False,,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),numeric,,1,-0.2285820312134041,0.7297200143026839,,False,,
+Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),numeric,,1,0.15974757490465769,1.867253166975936,,False,,
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (enrolled),numeric,,1,0.025761711525806235,1.7705916856734674,,False,,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (evaluations),numeric,,1,0.15505134940300594,3.605747121531043,,False,,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (approved),numeric,,1,-0.24350235136192916,2.840909439989608,,False,,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),numeric,,1,-0.1953678321855401,1.2230989186471166,,False,,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),numeric,,1,0.14459921119450003,0.7714874752569439,,False,,
+completion_rate_1st_sem,completion_rate_1st_sem,numeric,,1,-0.09928327305454261,0.3347213283861102,,False,,
+completion_rate_2nd_sem,completion_rate_2nd_sem,numeric,,1,-0.02588929781386103,0.35569716457016975,,False,,
+completion_rate_change,completion_rate_change,numeric,,1,-0.2257136963580657,0.18866421919989287,,False,,
+grade_change,grade_change,numeric,,1,0.05130608888727242,0.9629674385387856,,False,,
+Marital Status_1,Marital Status,nominal,1,2,-0.006862940143054216,,0.8883786647827623,True,0.0,1
+Marital Status_2,Marital Status,nominal,2,2,-0.2550896930031629,,0.08442246555987283,False,-0.2482267528601087,1
+Marital Status_4,Marital Status,nominal,4,2,0.0909556081219976,,0.018368067820558106,False,0.09781854826505182,1
+Marital Status_infrequent_sklearn,Marital Status,nominal,infrequent (pooled),2,0.15967842299859988,,0.008830801836806783,False,0.1665413631416541,1
+Application mode_1,Application mode,nominal,1,2,-0.08348960797879666,,0.3920876015542211,True,0.0,1
+Application mode_7,Application mode,nominal,7,2,-0.06319319437844528,,0.03037795831861533,False,0.02029641360035138,1
+Application mode_17,Application mode,nominal,17,2,-0.006453291315986785,,0.19604380077711056,False,0.07703631666280988,1
+Application mode_18,Application mode,nominal,18,2,-0.24166787457766806,,0.027905333804309432,False,-0.1581782665988714,1
+Application mode_39,Application mode,nominal,39,2,0.3800563485720398,,0.17520310844224657,False,0.46354595655083647,1
+Application mode_42,Application mode,nominal,42,2,-0.39481785255424207,,0.016955139526669022,False,-0.3113282445754454,1
+Application mode_43,Application mode,nominal,43,2,-0.3153078427813544,,0.07347227128223242,False,-0.2318182348025577,1
+Application mode_44,Application mode,nominal,44,2,-0.0023292502267654143,,0.04380077711056164,False,0.08116035775203125,1
+Application mode_51,Application mode,nominal,51,2,0.4895822565151149,,0.013422818791946308,False,0.5730718644939116,1
+Application mode_infrequent_sklearn,Application mode,nominal,infrequent (pooled),2,0.2263017067004849,,0.0307311903920876,False,0.30979131467928156,1
+Course_171,Course,nominal,171,2,0.5386895604922223,,0.048746026139173435,False,1.0839777554730887,9500
+Course_8014,Course,nominal,8014,2,-0.20036983281802861,,0.04627340162486754,False,0.34491836216283783,9500
+Course_9003,Course,nominal,9003,2,0.2862868814012005,,0.04627340162486754,False,0.831575076382067,9500
+Course_9070,Course,nominal,9070,2,-0.3684294313874325,,0.05121865065347934,False,0.17685876359343394,9500
+Course_9085,Course,nominal,9085,2,-0.2771694953348663,,0.07523843164959379,False,0.26811869964600016,9500
+Course_9119,Course,nominal,9119,2,0.30405132161969706,,0.03779583186153303,False,0.8493395166005635,9500
+Course_9130,Course,nominal,9130,2,0.397846549765536,,0.03002472624514306,False,0.9431347447464025,9500
+Course_9147,Course,nominal,9147,2,-0.28647320908597523,,0.08760155422112328,False,0.2588149858948912,9500
+Course_9238,Course,nominal,9238,2,0.3589662619659103,,0.08300953726598376,False,0.9042544569467768,9500
+Course_9254,Course,nominal,9254,2,-0.17226620331751777,,0.057223595902507945,False,0.3730219916633487,9500
+Course_9500,Course,nominal,9500,2,-0.5452881949808664,,0.1734369480748852,True,0.0,9500
+Course_9556,Course,nominal,9556,2,-0.2704946076711378,,0.017308371600141294,False,0.27479358730972864,9500
+Course_9670,Course,nominal,9670,2,0.22353906849908392,,0.06040268456375839,False,0.7688272634799503,9500
+Course_9773,Course,nominal,9773,2,0.17585122616707521,,0.07806428823737195,False,0.7211394211479416,9500
+Course_9853,Course,nominal,9853,2,0.41948757516202867,,0.04344754503708937,False,0.9647757701428952,9500
+Course_9991,Course,nominal,9991,2,-0.7061840891263975,,0.06181561285764747,False,-0.16089589414553107,9500
+Course_infrequent_sklearn,Course,nominal,infrequent (pooled),2,0.11063801662384855,,0.0021193924408336277,False,0.655926211604715,9500
+Previous qualification_1,Previous qualification,nominal,1,2,-0.25703244900134065,,0.8442246555987284,True,0.0,1
+Previous qualification_3,Previous qualification,nominal,3,2,-0.3692242103021899,,0.026139173436948077,False,-0.11219176130084924,1
+Previous qualification_19,Previous qualification,nominal,19,2,0.6646484155874929,,0.03779583186153303,False,0.9216808645888335,1
+Previous qualification_39,Previous qualification,nominal,39,2,-0.08632184968586923,,0.04486047333097845,False,0.17071059931547142,1
+Previous qualification_infrequent_sklearn,Previous qualification,nominal,infrequent (pooled),2,0.03661149137628814,,0.04697986577181208,False,0.2936439403776288,1
+Mother's qualification_1,Mother's qualification,nominal,1,2,0.17023583229762204,,0.24161073825503357,True,0.0,1
+Mother's qualification_2,Mother's qualification,nominal,2,2,-0.09117395971949299,,0.01907453196750265,False,-0.261409792017115,1
+Mother's qualification_3,Mother's qualification,nominal,3,2,-0.19214814687192608,,0.09784528435181915,False,-0.3623839791695481,1
+Mother's qualification_4,Mother's qualification,nominal,4,2,-0.21918941547815743,,0.012009890498057224,False,-0.38942524777577947,1
+Mother's qualification_12,Mother's qualification,nominal,12,2,0.34810480866140736,,0.010243730130695867,False,0.17786897636378532,1
+Mother's qualification_19,Mother's qualification,nominal,19,2,0.09273275420358189,,0.21688449311197458,False,-0.07750307809404015,1
+Mother's qualification_34,Mother's qualification,nominal,34,2,-0.34950646629517923,,0.032497350759448956,False,-0.5197422985928013,1
+Mother's qualification_37,Mother's qualification,nominal,37,2,-0.0029481465714863604,,0.22182974214058637,False,-0.1731839788691084,1
+Mother's qualification_38,Mother's qualification,nominal,38,2,-0.004358303240564743,,0.1278700105969622,False,-0.17459413553818678,1
+Mother's qualification_infrequent_sklearn,Mother's qualification,nominal,infrequent (pooled),2,0.2369324409885767,,0.020134228187919462,False,0.06669660869095465,1
+Father's qualification_1,Father's qualification,nominal,1,2,0.0021437696569536063,,0.1942776404097492,False,0.10646017047907276,37
+Father's qualification_2,Father's qualification,nominal,2,2,-0.01416548519285668,,0.01412928293889085,False,0.09015091562926247,37
+Father's qualification_3,Father's qualification,nominal,3,2,0.31544396023464033,,0.06110914871070293,False,0.4197603610567595,37
+Father's qualification_4,Father's qualification,nominal,4,2,0.2041847827209928,,0.010596962204168139,False,0.30850118354311196,37
+Father's qualification_19,Father's qualification,nominal,19,2,-0.07047955417134111,,0.21935711762628046,False,0.033836846650778046,37
+Father's qualification_34,Father's qualification,nominal,34,2,-0.15085182361724206,,0.028611797951253973,False,-0.046535422795122905,37
+Father's qualification_37,Father's qualification,nominal,37,2,-0.10431640082211915,,0.278700105969622,True,0.0,37
+Father's qualification_38,Father's qualification,nominal,38,2,-0.005645302240959058,,0.16072059342988343,False,0.09867109858116009,37
+Father's qualification_infrequent_sklearn,Father's qualification,nominal,infrequent (pooled),2,-0.1876325485936876,,0.032497350759448956,False,-0.08331614777156846,37
+Mother's occupation_0,Mother's occupation,nominal,0,2,-0.3531061052017846,,0.03496997527375486,False,-0.5982868845600803,9
+Mother's occupation_1,Mother's occupation,nominal,1,2,-0.02127319481090045,,0.02190038855528082,False,-0.26645397416919614,9
+Mother's occupation_2,Mother's occupation,nominal,2,2,0.11376681342159457,,0.07417873542917697,False,-0.13141396593670113,9
+Mother's occupation_3,Mother's occupation,nominal,3,2,-0.10652704833922481,,0.07806428823737195,False,-0.3517078276975205,9
+Mother's occupation_4,Mother's occupation,nominal,4,2,-0.30778080655933043,,0.18262098198516424,False,-0.5529615859176261,9
+Mother's occupation_5,Mother's occupation,nominal,5,2,0.21915342084169376,,0.12221829742140586,False,-0.026027358516601956,9
+Mother's occupation_6,Mother's occupation,nominal,6,2,-0.01663643110406374,,0.01942776404097492,False,-0.26181721046235945,9
+Mother's occupation_7,Mother's occupation,nominal,7,2,-0.3173429835909471,,0.055810667608618865,False,-0.5625237629492428,9
+Mother's occupation_9,Mother's occupation,nominal,9,2,0.24518077935829571,,0.3581773225008831,True,0.0,9
+Mother's occupation_90,Mother's occupation,nominal,90,2,-0.21492200959039973,,0.018014835747085834,False,-0.46010278894869544,9
+Mother's occupation_infrequent_sklearn,Mother's occupation,nominal,infrequent (pooled),2,0.7481689635494477,,0.03461674320028259,False,0.502988184191152,9
+Father's occupation_0,Father's occupation,nominal,0,2,-0.24325238092067206,,0.03002472624514306,False,-0.2429893396316513,9
+Father's occupation_1,Father's occupation,nominal,1,2,-0.41612016492155685,,0.0282585658777817,False,-0.4158571236325361,9
+Father's occupation_2,Father's occupation,nominal,2,2,-0.11538198535672924,,0.04521370540445072,False,-0.11511894406770848,9
+Father's occupation_3,Father's occupation,nominal,3,2,0.039781182922493885,,0.08265630519251148,False,0.040044224211514635,9
+Father's occupation_4,Father's occupation,nominal,4,2,-0.40100775167953795,,0.08654185800070646,False,-0.4007447103905172,9
+Father's occupation_5,Father's occupation,nominal,5,2,-0.1482735786570581,,0.1193924408336277,False,-0.14801053736803735,9
+Father's occupation_6,Father's occupation,nominal,6,2,0.34492090919561935,,0.0565171317555634,False,0.3451839504846401,9
+Father's occupation_7,Father's occupation,nominal,7,2,-0.1849303897819903,,0.14341222182974214,False,-0.18466734849296956,9
+Father's occupation_8,Father's occupation,nominal,8,2,0.13258677573350364,,0.07205934298834334,False,0.13284981702252438,9
+Father's occupation_9,Father's occupation,nominal,9,2,-0.00026304128902075074,,0.23277993641822678,True,0.0,9
+Father's occupation_10,Father's occupation,nominal,10,2,0.026111530311666298,,0.06075591663723066,False,0.026374571600687048,9
+Father's occupation_90,Father's occupation,nominal,90,2,0.3442320882905388,,0.016248675379724478,False,0.3444951295795596,9
+Father's occupation_infrequent_sklearn,Father's occupation,nominal,infrequent (pooled),2,0.6102782041271244,,0.026139173436948077,False,0.6105412454161452,9
+Displaced,Displaced,binary,,2,-0.3055598990052381,,0.5538678912045214,False,,
+Educational special needs,Educational special needs,binary,,2,0.196759300972028,,0.013422818791946308,False,,
+Gender,Gender,binary,,2,0.038864358054030684,,0.34510773578240905,False,,
+Scholarship holder,Scholarship holder,binary,,2,-0.2136893183874351,,0.2585658777817026,False,,
+International,International,binary,,2,0.3708574324043955,,0.023666548922642177,False,,
+academic_record_missing,academic_record_missing,binary,,2,0.2321287683012869,,0.04344754503708937,False,,
+grade_defined_1st_sem,grade_defined_1st_sem,binary,,2,0.1848460842146143,,0.8382197103496998,False,,
+grade_defined_2nd_sem,grade_defined_2nd_sem,binary,,2,-0.12210004388690446,,0.8004238784881668,False,,
+Application order,Application order,numeric,,2,0.006394581176573339,1.3276267776259538,,False,,
+Previous qualification (grade),Previous qualification (grade),numeric,,2,-0.11019468999588167,12.99184401044969,,False,,
+Admission grade,Admission grade,numeric,,2,0.11611275504139099,14.428601080022405,,False,,
+Age at enrollment,Age at enrollment,numeric,,2,-0.029716959534983156,7.4686436530491065,,False,,
+Curricular units 1st sem (credited),Curricular units 1st sem (credited),numeric,,2,0.25307578453888485,2.3700755026972704,,False,,
+Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),numeric,,2,0.05724643431065983,2.116338963689389,,False,,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),numeric,,2,-0.014184416467300594,3.743678666976999,,False,,
+Curricular units 1st sem (approved),Curricular units 1st sem (approved),numeric,,2,-0.11201881925087703,2.9142682618603017,,False,,
+Curricular units 1st sem (grade),Curricular units 1st sem (grade),numeric,,2,0.17263664283285235,1.2289900222316448,,False,,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),numeric,,2,-0.22090271891290586,0.6885708202822044,,False,,
+Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),numeric,,2,0.20568950801267286,1.9169965484436986,,False,,
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (enrolled),numeric,,2,-0.16661289771483895,1.7683645024220649,,False,,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (evaluations),numeric,,2,0.15015526893223144,3.515555374227002,,False,,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (approved),numeric,,2,-0.43078428799593854,2.8642628094983897,,False,,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),numeric,,2,-0.23747788980835347,1.2279345285981844,,False,,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),numeric,,2,0.16088619085754277,0.7564152892664103,,False,,
+completion_rate_1st_sem,completion_rate_1st_sem,numeric,,2,-0.14613522207624507,0.33501263270086146,,False,,
+completion_rate_2nd_sem,completion_rate_2nd_sem,numeric,,2,0.017379610780364707,0.3591987364643765,,False,,
+completion_rate_change,completion_rate_change,numeric,,2,-0.07806674256227902,0.191570979642626,,False,,
+grade_change,grade_change,numeric,,2,0.084188230390965,0.9750656287422259,,False,,
+Marital Status_1,Marital Status,nominal,1,3,0.14593274787671542,,0.8890851289297068,True,0.0,1
+Marital Status_2,Marital Status,nominal,2,3,-0.03335948865054215,,0.08053691275167785,False,-0.17929223652725756,1
+Marital Status_4,Marital Status,nominal,4,3,-0.1774914323508659,,0.02154715648180855,False,-0.32342418022758135,1
+Marital Status_infrequent_sklearn,Marital Status,nominal,infrequent (pooled),3,0.05721774976555841,,0.008830801836806783,False,-0.08871499811115702,1
+Application mode_1,Application mode,nominal,1,3,-0.17367913263937226,,0.398445778876722,True,0.0,1
+Application mode_7,Application mode,nominal,7,3,-0.25733750626304375,,0.029318262098198516,False,-0.08365837362367148,1
+Application mode_17,Application mode,nominal,17,3,-0.15360364711880212,,0.20028258565877782,False,0.020075485520570147,1
+Application mode_18,Application mode,nominal,18,3,0.09802834952830813,,0.025785941363475805,False,0.27170748216768037,1
+Application mode_39,Application mode,nominal,39,3,0.39209617295318333,,0.16955139526669022,False,0.5657753055925556,1
+Application mode_42,Application mode,nominal,42,3,-0.42528893101858944,,0.016248675379724478,False,-0.25160979837921715,1
+Application mode_43,Application mode,nominal,43,3,-0.2498724926133795,,0.06993995054750972,False,-0.07619335997400722,1
+Application mode_44,Application mode,nominal,44,3,0.005816249067400483,,0.045566937477922995,False,0.17949538170677273,1
+Application mode_51,Application mode,nominal,51,3,0.4809673221951763,,0.014482515012363122,False,0.6546464548345485,1
+Application mode_infrequent_sklearn,Application mode,nominal,infrequent (pooled),3,0.27517319254998435,,0.03037795831861533,False,0.4488523251893566,1
+Course_171,Course,nominal,171,3,0.36700679419006654,,0.05298481102084069,False,0.799574808867586,9500
+Course_8014,Course,nominal,8014,3,-0.4015622323399276,,0.04697986577181208,False,0.031005782337591825,9500
+Course_9003,Course,nominal,9003,3,0.3791645291654948,,0.04627340162486754,False,0.8117325438430143,9500
+Course_9070,Course,nominal,9070,3,-0.17826438803332453,,0.048746026139173435,False,0.2543036266441949,9500
+Course_9085,Course,nominal,9085,3,-0.3176870174927705,,0.07523843164959379,False,0.11488099718474892,9500
+Course_9119,Course,nominal,9119,3,0.24299709805352418,,0.035676439420699396,False,0.6755651127310436,9500
+Course_9130,Course,nominal,9130,3,0.22499456793677217,,0.031084422465559872,False,0.6575625826142916,9500
+Course_9147,Course,nominal,9147,3,-0.16750880381600888,,0.08300953726598376,False,0.2650592108615105,9500
+Course_9238,Course,nominal,9238,3,0.40288544483613986,,0.08512892970681737,False,0.8354534595136593,9500
+Course_9254,Course,nominal,9254,3,-0.10225078167184119,,0.058989756269869305,False,0.3303172330056782,9500
+Course_9500,Course,nominal,9500,3,-0.43256801467751943,,0.17131755563405157,True,0.0,9500
+Course_9556,Course,nominal,9556,3,-0.5503350212463868,,0.018721299894030378,False,-0.11776700656886735,9500
+Course_9670,Course,nominal,9670,3,0.2661541790030289,,0.05969622041681385,False,0.6987221936805483,9500
+Course_9773,Course,nominal,9773,3,0.3686249258054173,,0.0762981278700106,False,0.8011929404829368,9500
+Course_9853,Course,nominal,9853,3,0.31888262479499596,,0.047333097845284354,False,0.7514506394725153,9500
+Course_9991,Course,nominal,9991,3,-0.5678934419105008,,0.06040268456375839,False,-0.1353254272329814,9500
+Course_infrequent_sklearn,Course,nominal,infrequent (pooled),3,0.13965911404370687,,0.0021193924408336277,False,0.5722271287212263,9500
+Previous qualification_1,Previous qualification,nominal,1,3,-0.22571318715354977,,0.846344048039562,True,0.0,1
+Previous qualification_3,Previous qualification,nominal,3,3,-0.31761493072530234,,0.026492405510420345,False,-0.09190174357175257,1
+Previous qualification_19,Previous qualification,nominal,19,3,0.5655046280733451,,0.03638290356764394,False,0.7912178152268949,1
+Previous qualification_39,Previous qualification,nominal,39,3,-0.04286494546572544,,0.04697986577181208,False,0.18284824168782432,1
+Previous qualification_infrequent_sklearn,Previous qualification,nominal,infrequent (pooled),3,0.012988011912098118,,0.04380077711056164,False,0.23870119906564788,1
+Mother's qualification_1,Mother's qualification,nominal,1,3,0.2126291834425664,,0.2373719533733663,True,0.0,1
+Mother's qualification_2,Mother's qualification,nominal,2,3,-0.004249059774620006,,0.020487460261391734,False,-0.2168782432171864,1
+Mother's qualification_3,Mother's qualification,nominal,3,3,-0.09979514841933726,,0.09925821264570824,False,-0.31242433186190366,1
+Mother's qualification_4,Mother's qualification,nominal,4,3,-0.45708781866740983,,0.01095019427764041,False,-0.6697170021099762,1
+Mother's qualification_19,Mother's qualification,nominal,19,3,0.17845636056472264,,0.22006358177322502,False,-0.03417282287784376,1
+Mother's qualification_34,Mother's qualification,nominal,34,3,-0.3637548669638163,,0.03002472624514306,False,-0.5763840504063827,1
+Mother's qualification_37,Mother's qualification,nominal,37,3,0.12368659070337895,,0.22112327799364181,False,-0.08894259273918745,1
+Mother's qualification_38,Mother's qualification,nominal,38,3,-0.07976106974433848,,0.12963617096432356,False,-0.29239025318690487,1
+Mother's qualification_infrequent_sklearn,Mother's qualification,nominal,infrequent (pooled),3,0.48217540549971966,,0.031084422465559872,False,0.2695462220571533,1
+Father's qualification_1,Father's qualification,nominal,1,3,-0.06044677598771786,,0.20346167432002826,False,0.09664629930466836,37
+Father's qualification_2,Father's qualification,nominal,2,3,0.016785954968100522,,0.013422818791946308,False,0.17387903026048673,37
+Father's qualification_3,Father's qualification,nominal,3,3,0.28386453354777214,,0.0639350052984811,False,0.44095760884015833,37
+Father's qualification_19,Father's qualification,nominal,19,3,-0.02493957922893269,,0.21441186859766867,False,0.13215349606345353,37
+Father's qualification_34,Father's qualification,nominal,34,3,-0.09859618537111851,,0.026492405510420345,False,0.05849688992126771,37
+Father's qualification_37,Father's qualification,nominal,37,3,-0.15709307529238623,,0.26880960791239844,True,0.0,37
+Father's qualification_38,Father's qualification,nominal,38,3,0.14326117191055407,,0.16813846697280113,False,0.3003542472029403,37
+Father's qualification_infrequent_sklearn,Father's qualification,nominal,infrequent (pooled),3,-0.11053646790540614,,0.04132815259625574,False,0.04655660738698009,37
+Mother's occupation_0,Mother's occupation,nominal,0,3,-0.3521047897578808,,0.032497350759448956,False,-0.5700392453205803,9
+Mother's occupation_1,Mother's occupation,nominal,1,3,-0.020751871445234493,,0.019780996114447193,False,-0.2386863270079339,9
+Mother's occupation_2,Mother's occupation,nominal,2,3,0.14685057706360685,,0.07735782409042741,False,-0.07108387849909256,9
+Mother's occupation_3,Mother's occupation,nominal,3,3,0.05596161784461891,,0.0738255033557047,False,-0.16197283771808052,9
+Mother's occupation_4,Mother's occupation,nominal,4,3,-0.14823713275983474,,0.1808548216178029,False,-0.36617158832253416,9
+Mother's occupation_5,Mother's occupation,nominal,5,3,0.16933644418915275,,0.12151183327446131,False,-0.04859801137354666,9
+Mother's occupation_6,Mother's occupation,nominal,6,3,-0.04965101203667609,,0.02225362062875309,False,-0.2675854675993755,9
+Mother's occupation_7,Mother's occupation,nominal,7,3,-0.28381788623592824,,0.06110914871070293,False,-0.5017523417986276,9
+Mother's occupation_9,Mother's occupation,nominal,9,3,0.21793445556269941,,0.36100317908866125,True,0.0,9
+Mother's occupation_90,Mother's occupation,nominal,90,3,-0.2396101719251918,,0.017661603673613566,False,-0.4575446274878912,9
+Mother's occupation_infrequent_sklearn,Mother's occupation,nominal,infrequent (pooled),3,0.49638934614153285,,0.032144118685976684,False,0.27845489057883344,9
+Father's occupation_0,Father's occupation,nominal,0,3,-0.31450636176917035,,0.029318262098198516,False,-0.42175471735874237,9
+Father's occupation_1,Father's occupation,nominal,1,3,-0.006420649838046105,,0.031084422465559872,False,-0.11366900542761814,9
+Father's occupation_2,Father's occupation,nominal,2,3,-0.1510887178626292,,0.045920169551395267,False,-0.25833707345220125,9
+Father's occupation_3,Father's occupation,nominal,3,3,0.027493704429788712,,0.08548216178028965,False,-0.07975465115978332,9
+Father's occupation_4,Father's occupation,nominal,4,3,-0.30003139266506584,,0.08512892970681737,False,-0.40727974825463786,9
+Father's occupation_5,Father's occupation,nominal,5,3,-0.17188678315256092,,0.1193924408336277,False,-0.27913513874213297,9
+Father's occupation_6,Father's occupation,nominal,6,3,0.03720116763602583,,0.05333804309431296,False,-0.0700471879535462,9
+Father's occupation_7,Father's occupation,nominal,7,3,-0.00952272843773841,,0.14800423878488167,False,-0.11677108402731044,9
+Father's occupation_8,Father's occupation,nominal,8,3,0.1084090464449469,,0.06923348640056518,False,0.0011606908553748602,9
+Father's occupation_9,Father's occupation,nominal,9,3,0.10724835558957203,,0.2334864005651713,True,0.0,9
+Father's occupation_10,Father's occupation,nominal,10,3,-0.23029663597926703,,0.05757682797598022,False,-0.33754499156883905,9
+Father's occupation_90,Father's occupation,nominal,90,3,0.27606871266392224,,0.016955139526669022,False,0.16882035707435022,9
+Father's occupation_infrequent_sklearn,Father's occupation,nominal,infrequent (pooled),3,0.6196318595810875,,0.02507947721653126,False,0.5123835039915154,9
+Displaced,Displaced,binary,,3,-0.2647604633384623,,0.5485694101024373,False,,
+Educational special needs,Educational special needs,binary,,3,0.05196788273271525,,0.012716354645001766,False,,
+Gender,Gender,binary,,3,-0.19309191585689225,,0.3468738961497704,False,,
+Scholarship holder,Scholarship holder,binary,,3,-0.18256327802276928,,0.2522077004592017,False,,
+International,International,binary,,3,0.43369841301979256,,0.025432709290003533,False,,
+academic_record_missing,academic_record_missing,binary,,3,0.2025898430184457,,0.04627340162486754,False,,
+grade_defined_1st_sem,grade_defined_1st_sem,binary,,3,-0.06416151899803595,,0.8378664782762275,False,,
+grade_defined_2nd_sem,grade_defined_2nd_sem,binary,,3,-0.1090757655558794,,0.8018368067820558,False,,
+Application order,Application order,numeric,,3,-0.061289018130220065,1.3319228823247844,,False,,
+Previous qualification (grade),Previous qualification (grade),numeric,,3,-0.05478381668983455,13.042177463903064,,False,,
+Admission grade,Admission grade,numeric,,3,0.06311110647883236,14.305431155618217,,False,,
+Age at enrollment,Age at enrollment,numeric,,3,0.04531180987417609,7.484892368630754,,False,,
+Curricular units 1st sem (credited),Curricular units 1st sem (credited),numeric,,3,0.17770929117669543,2.3542437264606115,,False,,
+Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),numeric,,3,0.005276998061622192,2.0940133592081405,,False,,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),numeric,,3,0.04754980184946997,3.8576494959087415,,False,,
+Curricular units 1st sem (approved),Curricular units 1st sem (approved),numeric,,3,-0.49983784482356736,2.8838072428627255,,False,,
+Curricular units 1st sem (grade),Curricular units 1st sem (grade),numeric,,3,0.05361045694866964,1.2273465683671019,,False,,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),numeric,,3,-0.16250593886839573,0.6555699895648684,,False,,
+Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),numeric,,3,0.2644277278040682,1.8585232955621855,,False,,
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (enrolled),numeric,,3,0.07515358765761225,1.7412084833001222,,False,,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (evaluations),numeric,,3,0.1258910368086081,3.605387534519526,,False,,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (approved),numeric,,3,-0.33123059811810684,2.8256339986513423,,False,,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),numeric,,3,-0.16172167468865392,1.2264340709159418,,False,,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),numeric,,3,0.15733702198055866,0.7406239720632637,,False,,
+completion_rate_1st_sem,completion_rate_1st_sem,numeric,,3,0.03521562302361184,0.33064988593446876,,False,,
+completion_rate_2nd_sem,completion_rate_2nd_sem,numeric,,3,0.0884350279320665,0.35648430089791966,,False,,
+completion_rate_change,completion_rate_change,numeric,,3,-0.16148314825563717,0.1905058146392871,,False,,
+grade_change,grade_change,numeric,,3,0.02944488602949986,0.9733826035451029,,False,,
+Marital Status_1,Marital Status,nominal,1,4,0.005370652409243128,,0.8919491525423728,True,0.0,1
+Marital Status_2,Marital Status,nominal,2,4,-0.035505751287537204,,0.07980225988700565,False,-0.040876403696780333,1
+Marital Status_4,Marital Status,nominal,4,4,0.13982833512114662,,0.01942090395480226,False,0.1344576827119035,1
+Marital Status_infrequent_sklearn,Marital Status,nominal,infrequent (pooled),4,-0.14013998416434606,,0.00882768361581921,False,-0.14551063657358917,1
+Application mode_1,Application mode,nominal,1,4,-0.10159285657141078,,0.3908898305084746,True,0.0,1
+Application mode_7,Application mode,nominal,7,4,-0.04189901798351157,,0.03072033898305085,False,0.05969383858789921,1
+Application mode_17,Application mode,nominal,17,4,-0.02797428734686483,,0.20021186440677965,False,0.07361856922454595,1
+Application mode_18,Application mode,nominal,18,4,0.0023274315934881406,,0.025070621468926555,False,0.10392028816489891,1
+Application mode_39,Application mode,nominal,39,4,0.44562842106189693,,0.1694915254237288,False,0.5472212776333077,1
+Application mode_42,Application mode,nominal,42,4,-0.6302223410327529,,0.01942090395480226,False,-0.5286294844613421,1
+Application mode_43,Application mode,nominal,43,4,-0.10465796095028743,,0.07274011299435028,False,-0.0030651043788766513,1
+Application mode_44,Application mode,nominal,44,4,-0.14750368669491956,,0.04590395480225989,False,-0.045910830123508786,1
+Application mode_51,Application mode,nominal,51,4,0.46599032885010805,,0.014124293785310734,False,0.5675831854215189,1
+Application mode_infrequent_sklearn,Application mode,nominal,infrequent (pooled),4,0.10945722115276063,,0.031426553672316386,False,0.2110500777241714,1
+Course_171,Course,nominal,171,4,0.4090077989581128,,0.04943502824858757,False,0.8204659914604465,9500
+Course_8014,Course,nominal,8014,4,0.006878296057583394,,0.04943502824858757,False,0.4183364885599171,9500
+Course_9003,Course,nominal,9003,4,0.17788766977792408,,0.0490819209039548,False,0.5893458622802579,9500
+Course_9070,Course,nominal,9070,4,-0.24257415149661787,,0.05296610169491525,False,0.16888404100571586,9500
+Course_9085,Course,nominal,9085,4,-0.36269783389539795,,0.07627118644067797,False,0.04876035860693578,9500
+Course_9119,Course,nominal,9119,4,0.31704723672127977,,0.03672316384180791,False,0.7285054292236135,9500
+Course_9130,Course,nominal,9130,4,0.4392077243235342,,0.029661016949152543,False,0.8506659168258679,9500
+Course_9147,Course,nominal,9147,4,-0.017078624304611066,,0.09004237288135593,False,0.3943795681977227,9500
+Course_9238,Course,nominal,9238,4,0.3482597711984143,,0.07733050847457627,False,0.7597179637007481,9500
+Course_9254,Course,nominal,9254,4,-0.49937026566185866,,0.05755649717514124,False,-0.08791207315952493,9500
+Course_9500,Course,nominal,9500,4,-0.41145819250233373,,0.17337570621468926,True,0.0,9500
+Course_9556,Course,nominal,9556,4,-0.4348990564434821,,0.018361581920903956,False,-0.02344086394114836,9500
+Course_9670,Course,nominal,9670,4,0.29619723501671713,,0.0557909604519774,False,0.7076554275190509,9500
+Course_9773,Course,nominal,9773,4,0.26970566310055333,,0.0769774011299435,False,0.6811638556028871,9500
+Course_9853,Course,nominal,9853,4,0.22657164306362,,0.04060734463276836,False,0.6380298355659537,9500
+Course_9991,Course,nominal,9991,4,-0.6288263067649313,,0.06426553672316385,False,-0.2173681142625976,9500
+Course_infrequent_sklearn,Course,nominal,infrequent (pooled),4,0.07569464492999806,,0.00211864406779661,False,0.4871528374323318,9500
+Previous qualification_1,Previous qualification,nominal,1,4,-0.28030455091403234,,0.8453389830508474,True,0.0,1
+Previous qualification_3,Previous qualification,nominal,3,4,-0.3232994594028238,,0.02577683615819209,False,-0.04299490848879145,1
+Previous qualification_19,Previous qualification,nominal,19,4,0.4281589246620841,,0.03425141242937853,False,0.7084634755761164,1
+Previous qualification_39,Previous qualification,nominal,39,4,-0.04520125798891998,,0.048375706214689264,False,0.23510329292511234,1
+Previous qualification_40,Previous qualification,nominal,40,4,0.13454176331685996,,0.011652542372881356,False,0.4148463142308923,1
+Previous qualification_infrequent_sklearn,Previous qualification,nominal,infrequent (pooled),4,0.05565783240533932,,0.0346045197740113,False,0.33596238331937167,1
+Mother's qualification_1,Mother's qualification,nominal,1,4,0.2536277166999212,,0.2432909604519774,True,0.0,1
+Mother's qualification_2,Mother's qualification,nominal,2,4,-0.2536586538269547,,0.01730225988700565,False,-0.5072863705268759,1
+Mother's qualification_3,Mother's qualification,nominal,3,4,-0.08209325894086891,,0.10134180790960452,False,-0.33572097564079006,1
+Mother's qualification_4,Mother's qualification,nominal,4,4,-0.10129923280286326,,0.010946327683615819,False,-0.3549269495027845,1
+Mother's qualification_19,Mother's qualification,nominal,19,4,0.0843215195610272,,0.2132768361581921,False,-0.169306197138894,1
+Mother's qualification_34,Mother's qualification,nominal,34,4,-0.28250493454121434,,0.028954802259887006,False,-0.5361326512411355,1
+Mother's qualification_37,Mother's qualification,nominal,37,4,0.11374981694424159,,0.2252824858757062,False,-0.1398778997556796,1
+Mother's qualification_38,Mother's qualification,nominal,38,4,-0.08125551608871177,,0.1285310734463277,False,-0.33488323278863297,1
+Mother's qualification_infrequent_sklearn,Mother's qualification,nominal,infrequent (pooled),4,0.3186657950739299,,0.031073446327683617,False,0.06503807837400871,1
+Father's qualification_1,Father's qualification,nominal,1,4,-0.0017839578477552988,,0.2030367231638418,False,0.15695148720958257,37
+Father's qualification_2,Father's qualification,nominal,2,4,0.0038212644603298823,,0.01518361581920904,False,0.16255670951766774,37
+Father's qualification_3,Father's qualification,nominal,3,4,0.3843628192286714,,0.0646186440677966,False,0.5430982642860093,37
+Father's qualification_19,Father's qualification,nominal,19,4,-0.015122687749815247,,0.21362994350282485,False,0.1436127573075226,37
+Father's qualification_34,Father's qualification,nominal,34,4,-0.013950877220034824,,0.024364406779661018,False,0.14478456783730304,37
+Father's qualification_37,Father's qualification,nominal,37,4,-0.15873544505733786,,0.2786016949152542,True,0.0,37
+Father's qualification_38,Father's qualification,nominal,38,4,0.04856683811070914,,0.16101694915254236,False,0.207302283168047,37
+Father's qualification_infrequent_sklearn,Father's qualification,nominal,infrequent (pooled),4,-0.2776047018462603,,0.03954802259887006,False,-0.11886925678892243,37
+Mother's occupation_0,Mother's occupation,nominal,0,4,-0.32752536580508484,,0.03248587570621469,False,-0.529144853381062,9
+Mother's occupation_1,Mother's occupation,nominal,1,4,-0.16880133800237246,,0.02365819209039548,False,-0.37042082557834954,9
+Mother's occupation_2,Mother's occupation,nominal,2,4,0.01760268712304397,,0.07344632768361582,False,-0.18401680045293314,9
+Mother's occupation_3,Mother's occupation,nominal,3,4,-0.022123769194779264,,0.07768361581920905,False,-0.22374325677075638,9
+Mother's occupation_4,Mother's occupation,nominal,4,4,-0.23314372133441735,,0.1853813559322034,False,-0.43476320891039444,9
+Mother's occupation_5,Mother's occupation,nominal,5,4,0.07073437730796088,,0.1172316384180791,False,-0.13088511026801625,9
+Mother's occupation_6,Mother's occupation,nominal,6,4,-0.01032831175201873,,0.0211864406779661,False,-0.21194779932799584,9
+Mother's occupation_7,Mother's occupation,nominal,7,4,-0.19420153831207632,,0.06073446327683616,False,-0.39582102588805346,9
+Mother's occupation_9,Mother's occupation,nominal,9,4,0.2016194875759771,,0.359816384180791,True,0.0,9
+Mother's occupation_90,Mother's occupation,nominal,90,4,-0.052712989044247885,,0.01518361581920904,False,-0.254332476620225,9
+Mother's occupation_infrequent_sklearn,Mother's occupation,nominal,infrequent (pooled),4,0.6884337335165207,,0.033192090395480225,False,0.48681424594054357,9
+Father's occupation_0,Father's occupation,nominal,0,4,-0.20989852069151654,,0.026129943502824857,False,-0.18130022013598332,9
+Father's occupation_1,Father's occupation,nominal,1,4,-0.04583834992538137,,0.029661016949152543,False,-0.017240049369848156,9
+Father's occupation_2,Father's occupation,nominal,2,4,-0.15736924096882765,,0.04625706214689265,False,-0.12877094041329443,9
+Father's occupation_3,Father's occupation,nominal,3,4,-0.058845313106033144,,0.09110169491525423,False,-0.03024701255049993,9
+Father's occupation_4,Father's occupation,nominal,4,4,-0.3750659346266453,,0.0858050847457627,False,-0.3464676340711121,9
+Father's occupation_5,Father's occupation,nominal,5,4,-0.15480330217132718,,0.11405367231638418,False,-0.12620500161579395,9
+Father's occupation_6,Father's occupation,nominal,6,4,0.1946170266423499,,0.05614406779661017,False,0.22321532719788312,9
+Father's occupation_7,Father's occupation,nominal,7,4,-0.098798793490381,,0.1451271186440678,False,-0.07020049293484779,9
+Father's occupation_8,Father's occupation,nominal,8,4,0.22219447016020105,,0.07238700564971752,False,0.25079277071573425,9
+Father's occupation_9,Father's occupation,nominal,9,4,-0.028598300555533213,,0.2341101694915254,True,0.0,9
+Father's occupation_10,Father's occupation,nominal,10,4,-0.2235347033355595,,0.059322033898305086,False,-0.19493640278002627,9
+Father's occupation_90,Father's occupation,nominal,90,4,0.2772401246324515,,0.013771186440677966,False,0.3058384251879847,9
+Father's occupation_infrequent_sklearn,Father's occupation,nominal,infrequent (pooled),4,0.628254089514708,,0.026129943502824857,False,0.6568523900702412,9
+Displaced,Displaced,binary,,4,-0.2785592261585956,,0.5522598870056498,False,,
+Educational special needs,Educational special needs,binary,,4,0.16403681074556356,,0.012005649717514125,False,,
+Gender,Gender,binary,,4,-0.14410488489651607,,0.3516949152542373,False,,
+Scholarship holder,Scholarship holder,binary,,4,-0.09909600737895903,,0.2560028248587571,False,,
+International,International,binary,,4,0.3052978975058828,,0.024364406779661018,False,,
+academic_record_missing,academic_record_missing,binary,,4,0.18888929124820636,,0.042725988700564974,False,,
+grade_defined_1st_sem,grade_defined_1st_sem,binary,,4,0.3130514965203655,,0.8418079096045198,False,,
+grade_defined_2nd_sem,grade_defined_2nd_sem,binary,,4,-0.14345106087004217,,0.8068502824858758,False,,
+Application order,Application order,numeric,,4,-0.019917717144925184,1.3340376787394224,,False,,
+Previous qualification (grade),Previous qualification (grade),numeric,,4,-0.09304043410266195,13.130261597181711,,False,,
+Admission grade,Admission grade,numeric,,4,0.09034710239468266,14.53358128329446,,False,,
+Age at enrollment,Age at enrollment,numeric,,4,-0.08270844234589768,7.57778744117245,,False,,
+Curricular units 1st sem (credited),Curricular units 1st sem (credited),numeric,,4,0.24247605786930473,2.324624377219732,,False,,
+Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),numeric,,4,0.02955698127968802,2.0630937768805833,,False,,
+Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),numeric,,4,0.07732978125638712,3.823237809958389,,False,,
+Curricular units 1st sem (approved),Curricular units 1st sem (approved),numeric,,4,-0.3718662342176885,2.8542992481216634,,False,,
+Curricular units 1st sem (grade),Curricular units 1st sem (grade),numeric,,4,0.14675704626923072,1.2368279324721687,,False,,
+Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),numeric,,4,-0.16945918959460757,0.7023977891552313,,False,,
+Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),numeric,,4,0.15406919402194194,1.8483981636676052,,False,,
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (enrolled),numeric,,4,0.018531492302839417,1.7506785812219425,,False,,
+Curricular units 2nd sem (evaluations),Curricular units 2nd sem (evaluations),numeric,,4,0.12857500779234193,3.5650830925057053,,False,,
+Curricular units 2nd sem (approved),Curricular units 2nd sem (approved),numeric,,4,-0.3869958327272414,2.804773137003963,,False,,
+Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),numeric,,4,-0.15713609584522936,1.2466342829329478,,False,,
+Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),numeric,,4,0.08907466839096645,0.7413919035023412,,False,,
+completion_rate_1st_sem,completion_rate_1st_sem,numeric,,4,-0.09527496995894236,0.3325863455387745,,False,,
+completion_rate_2nd_sem,completion_rate_2nd_sem,numeric,,4,0.06091924427778644,0.3563295402146121,,False,,
+completion_rate_change,completion_rate_change,numeric,,4,-0.14305555191444908,0.19481186941665968,,False,,
+grade_change,grade_change,numeric,,4,0.05441508508667084,0.96334052141669,,False,,

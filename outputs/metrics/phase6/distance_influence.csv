@@ -1,0 +1,9 @@
+feature,group,type,original_sd,missing_imputed,prevalence_if_binary,standardised_gap_between_binary_values,variance_after_scaling,share_of_expected_squared_distance,max_abs_correlation_with_other_feature
+completion_rate_1st_sem,academic progress,continuous,0.3392121343676945,156,,,1.0,0.125,0.8476852199368698
+completion_rate_2nd_sem,academic progress,continuous,0.3630628209409016,157,,,0.9999999999999998,0.125,0.8476852199368698
+Admission grade,prior attainment,continuous,14.471111260967975,0,,,0.9999999999999998,0.125,0.6007405685960432
+Previous qualification (grade),prior attainment,continuous,13.143134086418323,0,,,1.0000000000000002,0.125,0.6007405685960432
+Displaced,living situation,binary,0.4973745022463406,0,0.5518508053122351,2.0108415455145856,1.0,0.125,0.26672542417563794
+Daytime/evening attendance,study mode,binary,0.3138861905962916,0,0.8892342469624188,3.1863182986693506,1.0000000000000002,0.125,0.26672542417563794
+mother_higher_education,family background,binary,0.3506756645865457,0,0.1435433738344165,2.852040828027709,0.9999999999999994,0.125,0.42262580285625007
+father_higher_education,family background,binary,0.29434430852091076,0,0.09578977112178581,3.3978619047275624,0.9999999999999999,0.125,0.42262580285625007

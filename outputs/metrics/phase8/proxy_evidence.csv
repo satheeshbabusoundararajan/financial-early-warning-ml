@@ -1,0 +1,33 @@
+sensitive_feature,evidence,model,quantity,value,detail
+Educational special needs,direct LR effect (development folds),B_LR,odds multiplier (0 -> 1),1.1142305736165878,5/5 folds same sign
+Gender,direct LR effect (development folds),B_LR,odds multiplier (0 -> 1),0.8701772874479524,4/5 folds same sign
+International,direct LR effect (development folds),B_LR,odds multiplier (0 -> 1),1.4317205007843323,5/5 folds same sign
+Age at enrollment,direct LR effect (development folds),B_LR,odds multiplier (per 1 training SD),0.948986017039722,4/5 folds same sign
+Educational special needs,direct LR effect (development folds),C_LR,odds multiplier (0 -> 1),1.1503750317492432,5/5 folds same sign
+Gender,direct LR effect (development folds),C_LR,odds multiplier (0 -> 1),0.989494197932086,4/5 folds same sign
+International,direct LR effect (development folds),C_LR,odds multiplier (0 -> 1),1.5472923437689914,5/5 folds same sign
+Age at enrollment,direct LR effect (development folds),C_LR,odds multiplier (per 1 training SD),1.0522904511129347,4/5 folds same sign
+Marital Status,direct LR effect (development folds),B_LR,largest |contrast| vs modal level (odds multiplier),0.873286477517098,level 2
+Marital Status,direct LR effect (development folds),C_LR,largest |contrast| vs modal level (odds multiplier),0.7463906533125878,level 2
+Gender,grouped permutation AP drop (development folds),B_LR,mean AP drop,-0.0007618883963534,rank 17 of 19
+Age at enrollment,grouped permutation AP drop (development folds),B_LR,mean AP drop,-0.0022713243873338,rank 18 of 19
+International,grouped permutation AP drop (development folds),B_LR,mean AP drop,0.0038717592877628,rank 7 of 19
+Marital Status,grouped permutation AP drop (development folds),B_LR,mean AP drop,-0.0027640822694453,rank 19 of 19
+Educational special needs,grouped permutation AP drop (development folds),B_LR,mean AP drop,2.59723406737572e-05,rank 15 of 19
+Gender,grouped permutation AP drop (development folds),C_LR,mean AP drop,-0.0002764523866636,rank 15 of 16
+Age at enrollment,grouped permutation AP drop (development folds),C_LR,mean AP drop,-0.0008495567316245,rank 16 of 16
+International,grouped permutation AP drop (development folds),C_LR,mean AP drop,0.0034481796297161,rank 9 of 16
+Marital Status,grouped permutation AP drop (development folds),C_LR,mean AP drop,0.0004895562741269,rank 12 of 16
+Educational special needs,grouped permutation AP drop (development folds),C_LR,mean AP drop,0.0001930479195579,rank 14 of 16
+Gender,proxy association (development data),,association with Course,0.4302955308360992,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Gender,proxy association (development data),,association with Curricular units 2nd sem (approved),0.238518632325009,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Age at enrollment,proxy association (development data),,association with Application mode,0.7471799393222274,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Age at enrollment,proxy association (development data),,association with Marital Status,0.6334286578220533,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+International,proxy association (development data),,association with Application mode,0.5262634615254437,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+International,proxy association (development data),,association with Mother's occupation,0.1592118602694381,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Marital Status,proxy association (development data),,association with Age at enrollment,0.6334286578220533,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Marital Status,proxy association (development data),,association with Displaced,0.2840399856540871,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Educational special needs,proxy association (development data),,association with Course,0.0761254553658534,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Educational special needs,proxy association (development data),,association with Curricular units 1st sem (enrolled),0.0400216647686068,Cramer's V / correlation ratio / |Spearman| by variable types (Phase 5)
+Age at enrollment,joint Age + Application mode permutation,B_LR,joint AP drop,0.0107482711546546,Age alone -0.0028
+Age at enrollment,joint Age + Application mode permutation,C_LR,joint AP drop,0.0229541209128963,Age alone -0.0003

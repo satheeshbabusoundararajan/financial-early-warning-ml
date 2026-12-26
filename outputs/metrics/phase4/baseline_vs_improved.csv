@@ -1,0 +1,13 @@
+candidate,kind,detail,mean,sd
+B: Random Forest,Baseline,Baseline,0.2561153114653704,0.025868639257176865
+B: Random Forest,Best imbalance,Best imbalance (Class weight),0.25768467029613695,0.02032283449712082
+B: Random Forest,Tuned,Tuned,0.27417236421859287,0.037571056406420875
+B: Logistic Regression,Baseline,Baseline,0.2520934670030694,0.018335520950014207
+B: Logistic Regression,Best imbalance,Best imbalance (Class weight),0.24964323063222693,0.01292036850848537
+B: Logistic Regression,Tuned,Tuned,0.2551837475436217,0.01329094010819524
+C: Gradient Boosting,Baseline,Baseline,0.2220319214058574,0.010885281571830618
+C: Gradient Boosting,Best imbalance,Best imbalance (Class weight),0.21965427042980434,0.0323355155198062
+C: Gradient Boosting,Tuned,Tuned,0.23107646353202083,0.024052903437334253
+C: Logistic Regression,Baseline,Baseline,0.22070000864759573,0.013107652077371667
+C: Logistic Regression,Best imbalance,Best imbalance (Class weight),0.21870076275315706,0.008641908436718793
+C: Logistic Regression,Tuned,Tuned,0.22391188933311862,0.014417848530970228

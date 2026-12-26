@@ -1,0 +1,64 @@
+{
+  "models": [
+    {
+      "role": "primary",
+      "configuration": "B",
+      "model": "logistic_regression",
+      "experiment_id": "tuning|B|logistic_regression|tuned",
+      "params": {
+        "model__C": 0.1,
+        "model__class_weight": "balanced"
+      },
+      "label": "B Logistic Regression (primary)",
+      "max_abs_diff_vs_phase4_oof": 1.1102230246251565e-16,
+      "permutation_seconds": 9.9
+    },
+    {
+      "role": "primary",
+      "configuration": "C",
+      "model": "logistic_regression",
+      "experiment_id": "tuning|C|logistic_regression|tuned",
+      "params": {
+        "model__C": 0.3,
+        "model__class_weight": null
+      },
+      "label": "C Logistic Regression (primary)",
+      "max_abs_diff_vs_phase4_oof": 9.71445146547012e-17,
+      "permutation_seconds": 4.2
+    },
+    {
+      "role": "comparison",
+      "configuration": "B",
+      "model": "random_forest",
+      "experiment_id": "tuning|B|random_forest|tuned",
+      "params": {
+        "model__class_weight": null,
+        "model__max_depth": 10,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 5
+      },
+      "label": "B Random Forest (comparison)",
+      "max_abs_diff_vs_phase4_oof": 1.6653345369377348e-16,
+      "permutation_seconds": 121.3
+    },
+    {
+      "role": "comparison",
+      "configuration": "C",
+      "model": "gradient_boosting",
+      "experiment_id": "tuning|C|gradient_boosting|tuned",
+      "params": {
+        "model__class_weight": null,
+        "model__learning_rate": 0.03,
+        "model__max_depth": 2,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 300
+      },
+      "label": "C Gradient Boosting (comparison)",
+      "max_abs_diff_vs_phase4_oof": 9.71445146547012e-17,
+      "permutation_seconds": 6.1
+    }
+  ],
+  "n_repeats": 10,
+  "seed": 42,
+  "runtime_seconds": 150.9
+}

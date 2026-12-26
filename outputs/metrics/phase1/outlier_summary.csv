@@ -1,0 +1,20 @@
+feature,q1,median,q3,min,max,n_beyond_1.5_iqr,n_beyond_3_iqr,n_exact_zero
+Application order,1.0,1.0,2.0,0.0,9.0,541,138,1
+Previous qualification (grade),125.0,133.1,140.0,95.0,190.0,179,3,0
+Admission grade,117.9,126.1,134.8,95.0,190.0,86,3,0
+Age at enrollment,19.0,20.0,25.0,17.0,70.0,441,156,0
+Curricular units 1st sem (credited),0.0,0.0,0.0,0.0,20.0,577,577,3847
+Curricular units 1st sem (enrolled),5.0,6.0,7.0,0.0,26.0,424,106,180
+Curricular units 1st sem (evaluations),6.0,8.0,10.0,0.0,45.0,158,33,349
+Curricular units 1st sem (approved),3.0,5.0,6.0,0.0,26.0,180,40,718
+Curricular units 1st sem (grade),11.0,12.28571429,13.4,0.0,18.875,726,718,718
+Curricular units 1st sem (without evaluations),0.0,0.0,0.0,0.0,12.0,294,294,4130
+Curricular units 2nd sem (credited),0.0,0.0,0.0,0.0,19.0,530,530,3894
+Curricular units 2nd sem (enrolled),5.0,6.0,7.0,0.0,23.0,369,45,180
+Curricular units 2nd sem (evaluations),6.0,8.0,10.0,0.0,33.0,109,15,401
+Curricular units 2nd sem (approved),2.0,5.0,6.0,0.0,20.0,44,5,870
+Curricular units 2nd sem (grade),10.75,12.2,13.33333333,0.0,18.57142857,877,870,870
+Curricular units 2nd sem (without evaluations),0.0,0.0,0.0,0.0,12.0,282,282,4142
+Unemployment rate,9.4,11.1,13.9,7.6,16.2,0,0,0
+Inflation rate,0.3,1.4,2.6,-0.8,3.7,0,0,0
+GDP,-1.7,0.32,1.79,-4.06,3.51,0,0,0

@@ -1,0 +1,45 @@
+# Environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Data is re-downloaded from UCI; never commit raw or processed copies
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Serialized models and rehearsal runs stay local
+outputs/final_evaluation_rehearsal/
+outputs/models/*
+!outputs/models/.gitkeep
+
+# Row-level / reconstructive artefacts
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+outputs/splits/*
+!outputs/splits/.gitkeep
+outputs/final_evaluation/test_predictions.csv
+outputs/final_evaluation/test_cluster_assignments.csv
+outputs/final_evaluation/case_*.csv
+outputs/final_evaluation/cs_lr_development_oof.csv
+outputs/metrics/phase5/case_*.csv
+outputs/figures/phase5/fig06_development_case_explanations.png
+outputs/metrics/phase6/cluster_assignments_dev.csv
+outputs/metrics/phase6/oof_scores_by_cluster.csv
+outputs/metrics/phase2/transformation_examples_train.csv
+outputs/figures/phase8/fig01_selection_rates.png
+outputs/figures/phase8/fig02_true_positive_rates.png
+outputs/figures/phase8/fig03_false_positive_rates.png
+outputs/figures/phase8/fig04_precision.png
+outputs/figures/phase8/fig05_c_vs_cs_disparities.png
+outputs/figures/phase8/fig07_dev_vs_test_selection.png
+
+~$*

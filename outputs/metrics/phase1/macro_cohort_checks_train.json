@@ -1,0 +1,35 @@
+{
+  "macro_profile_vs_debtor": {
+    "effect": 0.13668725790950859,
+    "statistic": 75.10443063719525,
+    "p_value": 1.507018515656815e-12,
+    "dof": 9,
+    "pct_cells_expected_lt5": 0.0
+  },
+  "macro_profile_vs_course": {
+    "effect": 0.11522778076172516,
+    "statistic": 565.86471214447,
+    "p_value": 2.447085792154886e-51,
+    "dof": 144,
+    "pct_cells_expected_lt5": 5.88235294117647
+  },
+  "macro_profile_vs_application_mode": {
+    "effect": 0.16102854717372517,
+    "statistic": 976.8448828827418,
+    "p_value": 4.2007722583339716e-120,
+    "dof": 153,
+    "pct_cells_expected_lt5": 53.888888888888886
+  },
+  "macro_profile_vs_original_outcome": {
+    "effect": 0.05780367209259871,
+    "statistic": 41.641188967817506,
+    "p_value": 0.0012408455848364984,
+    "dof": 18,
+    "pct_cells_expected_lt5": 0.0
+  },
+  "each_macro_variable_determines_profile": {
+    "Unemployment rate": true,
+    "Inflation rate": false,
+    "GDP": true
+  }
+}

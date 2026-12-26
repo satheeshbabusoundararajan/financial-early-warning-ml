@@ -1,0 +1,3 @@
+configuration,model,average_precision_mean,mean_diff,folds_positive
+S2_C_without_sensitive,logistic_regression,0.2231367670804893,0.0024367584328935,2.0
+S2_C_without_sensitive,gradient_boosting,0.2056612721828926,-0.0163706492229647,0.0

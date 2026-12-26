@@ -1,0 +1,62 @@
+{
+  "B": {
+    "ranking_by_mean_cv_ap": [
+      {
+        "model": "random_forest",
+        "ap_mean": 0.2561,
+        "ap_std": 0.0259
+      },
+      {
+        "model": "logistic_regression",
+        "ap_mean": 0.2521,
+        "ap_std": 0.0183
+      },
+      {
+        "model": "gradient_boosting",
+        "ap_mean": 0.2468,
+        "ap_std": 0.0153
+      },
+      {
+        "model": "decision_tree",
+        "ap_mean": 0.2093,
+        "ap_std": 0.0428
+      }
+    ],
+    "best": "random_forest",
+    "within_one_sd_of_best": [
+      "random_forest",
+      "logistic_regression",
+      "gradient_boosting"
+    ]
+  },
+  "C": {
+    "ranking_by_mean_cv_ap": [
+      {
+        "model": "gradient_boosting",
+        "ap_mean": 0.222,
+        "ap_std": 0.0109
+      },
+      {
+        "model": "logistic_regression",
+        "ap_mean": 0.2207,
+        "ap_std": 0.0131
+      },
+      {
+        "model": "random_forest",
+        "ap_mean": 0.2126,
+        "ap_std": 0.0164
+      },
+      {
+        "model": "decision_tree",
+        "ap_mean": 0.1656,
+        "ap_std": 0.0155
+      }
+    ],
+    "best": "gradient_boosting",
+    "within_one_sd_of_best": [
+      "gradient_boosting",
+      "logistic_regression",
+      "random_forest"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+experiment_id,semester,raw_block_ap_drop,sum_individual_model_input_drops,largest_individual_column,largest_individual_drop,both_semesters_block_drop
+tuning|B|logistic_regression|tuned,1st,0.013519066673069832,0.05279959656368507,Curricular units 1st sem (approved),0.02505548190060832,0.07970352229033635
+tuning|B|logistic_regression|tuned,2nd,0.07179726853482479,0.05126828085485585,Curricular units 2nd sem (approved),0.03019041384757984,0.07970352229033635
+tuning|B|random_forest|tuned,1st,0.020681864051422305,0.015526939022025957,completion_rate_1st_sem,0.011091049596628533,0.11109822689553113
+tuning|B|random_forest|tuned,2nd,0.07772566827304217,0.03236588227171432,completion_rate_2nd_sem,0.014981967748010448,0.11109822689553113

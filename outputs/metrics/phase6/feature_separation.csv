@@ -1,0 +1,9 @@
+feature,group,r2_between_clusters
+Daytime/evening attendance,study mode,0.9718414622522912
+mother_higher_education,family background,0.6923579349570284
+completion_rate_2nd_sem,academic progress,0.5967052175847549
+completion_rate_1st_sem,academic progress,0.5921671260552024
+father_higher_education,family background,0.4279044794761929
+Displaced,living situation,0.09520478426821531
+Admission grade,prior attainment,0.02910429402920906
+Previous qualification (grade),prior attainment,0.017023495950532878

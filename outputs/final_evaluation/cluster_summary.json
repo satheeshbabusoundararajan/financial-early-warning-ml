@@ -1,0 +1,10 @@
+{
+ "test_silhouette_dev_fitted_space": 0.3273405934650128,
+ "dev_silhouette": 0.32780765597292694,
+ "test_cluster_sizes": {
+  "0": 505,
+  "1": 172,
+  "2": 118,
+  "3": 90
+ }
+}

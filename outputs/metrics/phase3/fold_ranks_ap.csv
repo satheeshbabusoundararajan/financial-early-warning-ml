@@ -1,0 +1,13 @@
+configuration,model,0,1,2,3,4
+A,decision_tree,3.0,1.0,4.0,4.0,4.0
+A,gradient_boosting,4.0,3.0,2.0,3.0,3.0
+A,logistic_regression,2.0,2.0,1.0,1.0,1.0
+A,random_forest,1.0,4.0,3.0,2.0,2.0
+B,decision_tree,2.0,4.0,4.0,4.0,4.0
+B,gradient_boosting,4.0,2.0,2.0,1.0,2.0
+B,logistic_regression,3.0,3.0,1.0,3.0,1.0
+B,random_forest,1.0,1.0,3.0,2.0,3.0
+C,decision_tree,4.0,4.0,4.0,4.0,4.0
+C,gradient_boosting,2.0,2.0,1.0,2.0,1.0
+C,logistic_regression,1.0,3.0,2.0,1.0,2.0
+C,random_forest,3.0,1.0,3.0,3.0,3.0

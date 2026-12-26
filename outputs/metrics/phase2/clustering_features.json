@@ -1,0 +1,51 @@
+{
+  "features": [
+    "completion_rate_1st_sem",
+    "completion_rate_2nd_sem",
+    "Admission grade",
+    "Previous qualification (grade)",
+    "Age at enrollment",
+    "Displaced",
+    "Daytime/evening attendance",
+    "mother_higher_education",
+    "father_higher_education"
+  ],
+  "n_features": 9,
+  "nan_counts_train": {
+    "completion_rate_1st_sem": 156,
+    "completion_rate_2nd_sem": 157
+  },
+  "exclusions": {
+    "Debtor": "Profiled after clustering only",
+    "Target": "Outcome; profiled after clustering only",
+    "Tuition fees up to date": "Direct financial-status proxy",
+    "Scholarship holder": "Financial-status variable; profiled after clustering",
+    "Macro indicators": "Cohort identifiers, not student characteristics",
+    "High-cardinality nominals (Course, occupations, application mode, ...)": "One-hot expansion would dominate Euclidean distance",
+    "Gender, nationality, marital status, special needs": "Protected attributes; profiled after clustering, not used to form groups",
+    "Semester grade averages": "Undefined for students with no approved units; completion rates carry the academic signal"
+  },
+  "higher_education_codes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "train_means": {
+    "completion_rate_1st_sem": 0.7326,
+    "completion_rate_2nd_sem": 0.6939,
+    "Admission grade": 126.9448,
+    "Previous qualification (grade)": 132.6457,
+    "Age at enrollment": 23.1704,
+    "Displaced": 0.5519,
+    "Daytime/evening attendance": 0.8892,
+    "mother_higher_education": 0.1435,
+    "father_higher_education": 0.0958
+  }
+}

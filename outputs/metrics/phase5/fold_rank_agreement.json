@@ -1,0 +1,58 @@
+{
+  "tuning|B|logistic_regression|tuned": {
+    "raw_level": {
+      "pairs": 10,
+      "spearman_mean": 0.45736842105263154,
+      "spearman_min": 0.0912280701754386,
+      "spearman_max": 0.7614035087719299
+    },
+    "model_input_level": {
+      "pairs": 10,
+      "spearman_mean": 0.3871042471042472,
+      "spearman_min": 0.08648648648648649,
+      "spearman_max": 0.6293436293436294
+    }
+  },
+  "tuning|C|logistic_regression|tuned": {
+    "raw_level": {
+      "pairs": 10,
+      "spearman_mean": 0.471764705882353,
+      "spearman_min": -0.0823529411764706,
+      "spearman_max": 0.75
+    },
+    "model_input_level": {
+      "pairs": 10,
+      "spearman_mean": 0.4538235294117647,
+      "spearman_min": -0.07941176470588236,
+      "spearman_max": 0.8676470588235294
+    }
+  },
+  "tuning|B|random_forest|tuned": {
+    "raw_level": {
+      "pairs": 10,
+      "spearman_mean": 0.4171929824561403,
+      "spearman_min": 0.21403508771929824,
+      "spearman_max": 0.7719298245614035
+    },
+    "model_input_level": {
+      "pairs": 10,
+      "spearman_mean": 0.23021879021879027,
+      "spearman_min": 0.042728442728442735,
+      "spearman_max": 0.6177606177606179
+    }
+  },
+  "tuning|C|gradient_boosting|tuned": {
+    "raw_level": {
+      "pairs": 10,
+      "spearman_mean": 0.38877920116750136,
+      "spearman_min": 0.056701030927835044,
+      "spearman_max": 0.6826215022091311
+    },
+    "model_input_level": {
+      "pairs": 10,
+      "spearman_mean": 0.4376830854152679,
+      "spearman_min": 0.12150220913107511,
+      "spearman_max": 0.6929307805596465
+    }
+  }
+}

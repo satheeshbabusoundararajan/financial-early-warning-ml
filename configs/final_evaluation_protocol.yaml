@@ -1,0 +1,207 @@
+# Phase 7 final evaluation protocol (frozen). Human-readable version: docs/final_evaluation_protocol.md.
+# Committed before the 885-row test partition is opened. The runner
+# (scripts/run_phase7_final_evaluation.py) refuses to open the test set if this file, the runner or
+# src/final_evaluation.py differ from the committed version, or if any checksum below does not match.
+# Nothing in this file may be changed in response to held-out results.
+
+protocol_version: 1
+frozen_on: "2026-12-11"
+base_commit: 63384ea   # all Phase 0-6 implementations and results; the protocol commit is recorded at run time
+code:
+  - src/final_evaluation.py
+  - scripts/run_phase7_final_evaluation.py
+  - "existing modules: src/features.py, src/preprocessing.py, src/classification.py, src/imbalance.py, src/evaluation.py, src/explainability.py, src/clustering.py"
+
+dataset:
+  file: data/raw/uci_697_data.csv
+  sha256: a1b1a6531bbb93a5c7fdf0093b47172776652a4ffb12342fb79655c85b74801b
+  rows: 4424
+  target: Debtor
+  positive_label: 1
+
+split:
+  file: outputs/splits/frozen_split_seed42.json
+  file_sha256: 3b5a3d87b95a7f8439052e1625b1ede723d033a95aef2fa7f49bda253473e7cc
+  seed: 42
+  stratified_on: Debtor
+  development: {n: 3539, positives: 402, row_ids_sha256: 551614cd128089a823129fadd6c878729ac9ef5d5f0f214eff21fdd9fa1d82c3}
+  test: {n: 885, positives: 101, row_ids_sha256: 212ed476bfe5d1b01d4bfa26a099922255e567450825fd8ed7e9a31430dd687c}
+  row_ids_hash_definition: "sha256 of json.dumps(sorted integer row_ids)"
+
+features:
+  source: "src/features.py (primary_configs, sensitivity_configs); configs/feature_manifest.csv"
+  feature_manifest_sha256: dfd5bc50eea43af75636d460c2e8bd6f88053222f7e208a4cf9e5f5830d6e7dd
+  configurations:
+    A: {raw_features: 30, academic_builder: true, engineered: true, missingness: aware, note: "B + Tuition fees up to date; diagnostic only"}
+    B: {raw_features: 29, academic_builder: true, engineered: true, missingness: aware}
+    C: {raw_features: 16, academic_builder: false, engineered: false, missingness: aware}
+    C-S:
+      definition: "C minus the five Phase 4 S2 attributes (sensitivity_configs()['S2_C_without_sensitive'])"
+      removed: [Gender, "Age at enrollment", International, "Marital Status", "Educational special needs"]
+      raw_features: ["Application mode", "Application order", Course, "Previous qualification",
+                     "Previous qualification (grade)", "Mother's qualification", "Father's qualification",
+                     "Mother's occupation", "Father's occupation", "Admission grade", Displaced]
+  preprocessing: >-
+    src/preprocessing.build_preprocessor: AcademicFeatureBuilder (A/B: Course 171 all-zero records set
+    to missing + indicators + engineered features) -> one-hot for nominal (min_frequency 0.01,
+    handle_unknown infrequent_if_exist) / binary mode imputation / numeric median imputation
+    (+ StandardScaler for Logistic Regression only). Fitted on all 3,539 development rows.
+
+models:   # build_strategy_pipeline(model, config, dictionary, "none").set_params(model__<param>=value)
+  B_LR:
+    role: primary
+    configuration: B
+    model: logistic_regression
+    params: {C: 0.1, class_weight: balanced}
+    fixed: {penalty: l2, solver: lbfgs, max_iter: 5000, random_state: 42}
+    development_reference: {source: phase4, experiment_id: "tuning|B|logistic_regression|tuned"}
+  C_LR:
+    role: primary
+    configuration: C
+    model: logistic_regression
+    params: {C: 0.3, class_weight: null}
+    fixed: {penalty: l2, solver: lbfgs, max_iter: 5000, random_state: 42}
+    development_reference: {source: phase4, experiment_id: "tuning|C|logistic_regression|tuned"}
+  B_RF:
+    role: comparison
+    configuration: B
+    model: random_forest
+    params: {max_depth: 10, min_samples_leaf: 5, max_features: sqrt, class_weight: null}
+    fixed: {n_estimators: 500, random_state: 42}
+    development_reference: {source: phase4, experiment_id: "tuning|B|random_forest|tuned"}
+  C_GB:
+    role: comparison
+    configuration: C
+    model: gradient_boosting
+    params: {learning_rate: 0.03, n_estimators: 300, max_depth: 2, min_samples_leaf: 1, class_weight: null}
+    fixed: {subsample: 1.0, random_state: 42}
+    development_reference: {source: phase4, experiment_id: "tuning|C|gradient_boosting|tuned"}
+  A_LR:
+    role: diagnostic   # includes tuition status; never presented as deployable
+    configuration: A
+    model: logistic_regression
+    params: {}
+    fixed: {C: 1.0, class_weight: null, penalty: l2, solver: lbfgs, max_iter: 5000, random_state: 42}
+    development_reference: {source: phase3, configuration: A, model: logistic_regression}
+  Dummy:
+    role: baseline   # constant score = development prevalence
+    configuration: B
+    model: dummy_prior
+    params: {}
+    fixed: {strategy: prior}
+    development_reference: {source: phase3, configuration: B, model: dummy_prior}
+  CS_LR:
+    role: responsible_ai_sensitivity   # not a replacement candidate
+    configuration: C-S
+    model: logistic_regression
+    params: {C: 0.3, class_weight: null}
+    fixed: {penalty: l2, solver: lbfgs, max_iter: 5000, random_state: 42}
+    development_reference: {source: "computed by the runner on the persisted folds before the test set is opened"}
+
+fitting:
+  rows: "all 3,539 development rows (imputers, encoders, scalers, builder and model parameters)"
+  development_reproduction_check: "fold refits on persisted folds must reproduce the Phase 3/4 OOF scores (max |diff| <= 1e-9) before test access"
+  artefacts: "outputs/models/final/*.joblib (git-ignored, regenerable; SHA-256 recorded in the evaluation manifest)"
+  no_further_tuning: true
+
+scores:
+  definition: "predict_proba for Debtor = 1 (risk scores; not calibrated probabilities)"
+
+metrics:
+  ranking: [average_precision (step-wise, sklearn), roc_auc]
+  default_threshold_diagnostic:
+    rule: "flag score > 0.5 (secondary diagnostic only, not an operating policy)"
+    report: [accuracy, balanced_accuracy, precision, recall, f1, specificity, false_positive_rate,
+             false_negative_rate, tn, fp, fn, tp, n_flagged, prop_flagged]
+    undefined: "precision NaN when nobody is flagged; never converted to 0"
+
+policies:
+  ranking_rule: "score descending; ties broken by ascending row_id (label-independent; evaluation.top_k_selection)"
+  k_rule: "K = floor(capacity x n)"
+  primary: {name: top_20, capacity: 0.20, k_test: 177}
+  secondary: {name: top_10, capacity: 0.10, k_test: 88}
+  report: [k, tp, fp, fn, tn, precision_at_k, recall_at_k, f1, lift, boundary_score, n_tied_at_boundary]
+  f1_definition: "2TP / (K + positives)"
+  lift_reference: "precision_at_k / observed held-out debtor prevalence (random-selection precision)"
+  primary_counts: "deterministic integer counts from the concrete selection"
+  secondary_counts: "tie-averaged expected counts (evaluation.top_k_metrics), labelled separately"
+  boundary_note: "the test score boundary may differ from development; the policy is capacity-based"
+
+uncertainty:
+  bootstrap:
+    resamples: 2000
+    seed: 42
+    scheme: "resample the 885 test rows with replacement (not stratified); fitted models frozen (no refit)"
+    interval: "percentile 2.5 / 97.5"
+    metrics: [average_precision, roc_auc, precision_at_20, recall_at_20, lift_at_20, precision_at_10, recall_at_10, lift_at_10]
+    top_k: "ranking and K recomputed in every resample (K = floor(capacity x 885)); ties by score desc, row_id asc, then resample position"
+    degenerate_resamples: "resamples without both classes are skipped and counted"
+    paired_differences:   # same resamples for both models; metrics AP, ROC-AUC, precision_at_20
+      - [B_LR, C_LR]
+      - [B_RF, B_LR]
+      - [C_GB, C_LR]
+      - [C_LR, CS_LR]
+      - [A_LR, B_LR]
+      - [B_LR, Dummy]
+      - [C_LR, Dummy]
+  wilson: "95% Wilson intervals for observed precision_at_k, recall_at_k and every subgroup proportion"
+  interpretation: >-
+    Intervals are descriptive (885 rows, 101 debtors), not adjusted for multiplicity, conditional on
+    the fitted models (training variability not included). No statistical superiority is claimed
+    from point estimates.
+
+subgroups:
+  models: [B_LR, C_LR, CS_LR]
+  policy: "global top 20% of the whole test cohort (no group-specific thresholds; sensitive attributes never alter selection)"
+  attributes:
+    Gender: {column: Gender, levels: {"1": male, "0": female}}
+    Age band: {column: "Age at enrollment", bins: "(0,19] 17-19, (19,22] 20-22, (22,29] 23-29, (29,200] 30+ (Phase 5 development bands)"}
+    International: {column: International, levels: {"0": no, "1": yes}}
+    Marital status (grouped): {column: "Marital Status", levels: "code 1 = single; all other codes pooled"}
+    Educational special needs: {column: "Educational special needs", levels: {"0": no, "1": yes}}
+    Displaced: {column: Displaced, levels: {"0": no, "1": yes}}
+  report: [n, positives, negatives, prevalence, n_selected, selection_rate, tp, fp, fn, tn, precision,
+           recall_tpr, false_positive_rate, false_negative_rate, Wilson 95% intervals for each proportion]
+  flags:
+    small_n: "n < 30"
+    few_positives: "positives < 10 (recall / FNR unstable)"
+    few_negatives: "negatives < 10 (FPR unstable)"
+    few_selected: "n_selected < 10 (precision unstable)"
+    undefined: "metric with zero denominator -> NaN plus flag, never 0"
+  use: "collected for Phase 8 interpretation; not used for model selection"
+
+clustering:
+  model: "Phase 6 primary: 8 features, median imputation + StandardScaler fitted on development rows, K-Means K=4, n_init 20, max_iter 500, lloyd, random_state 42, ids relabelled by development size"
+  check: "development assignments must equal outputs/metrics/phase6/cluster_assignments_dev.csv"
+  test_assignment: "development-fitted preprocessing + K-Means predict (no refit on test rows; no PCA refit)"
+  names: "unchanged Phase 6 names; never renamed from test debtor rates"
+  report: [cluster sizes, silhouette of test rows in the development-fitted space (descriptive),
+           debtor counts and rates with Wilson 95% intervals, profiles vs development, top-20% selection rates by cluster (B_LR, C_LR)]
+
+case_studies:
+  models: [B_LR, C_LR]
+  categories: {TP: "selected under top 20% and Debtor = 1", FN: "not selected and Debtor = 1", FP: "selected and Debtor = 0"}
+  eligibility:   # data-quality check; ineligible rows in each category go to an error-analysis log
+    - "academic record present (not a Course 171 all-zero record)"
+    - "approved <= enrolled in both semesters"
+    - "credited <= approved in both semesters"
+    - "grade > 0 whenever approved > 0, in both semesters"
+  selection: "among eligible rows of the category, sort by score ascending then row_id; take position (m-1)//2 (lower median)"
+  empty_category: "reported as empty"
+  report: [case_id, actual label, score, rank (1 = highest), selected, non-sensitive attribute values,
+           exact log-odds decomposition by builder column (intercept + contributions = decision_function = logit(score)),
+           assigned cluster]
+  withheld_values: "attributes whose data-dictionary sensitivity is not 'none' (contributions still shown)"
+
+development_vs_test:
+  development_fold_mean: [average_precision, roc_auc]   # mean over the 5 persisted folds
+  development_pooled_oof: [roc_auc, precision_at_20, recall_at_20, lift_at_20, precision_at_10, recall_at_10, lift_at_10]
+  test: "same quantities on the 885 test rows"
+  labels: "'model-selection CV score' for development, 'final independent test performance' for test"
+
+outputs:
+  metrics: outputs/final_evaluation/
+  figures: outputs/figures/phase7/
+  models: outputs/models/final/
+  rerun_guard: "the runner refuses to run once outputs/final_evaluation/evaluation_manifest.json exists; --verify recomputes in memory and compares without overwriting"
+  rehearsal: "--rehearsal runs the identical code with development folds 1-4 as 'development' and fold 0 as 'held-out' (no test access), writing to outputs/final_evaluation_rehearsal/ (git-ignored)"

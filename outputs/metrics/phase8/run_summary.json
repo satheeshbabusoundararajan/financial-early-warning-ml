@@ -1,0 +1,39 @@
+{
+ "created_utc": "2026-12-11T22:08:22.938666+00:00",
+ "models": [
+  "B_LR",
+  "C_LR",
+  "CS_LR"
+ ],
+ "reference_levels": {
+  "Age band": "17-19",
+  "Displaced": "yes",
+  "Educational special needs": "no",
+  "Gender": "female",
+  "International": "no",
+  "Marital status (grouped)": "single (code 1)"
+ },
+ "input_sha256": {
+  "subgroups": "cd34ed10a6b6df5f6862dc97cb0824a8f95e3e7b874ca3420f3b61b84108136a",
+  "predictions": "4bce03490d29a68bd7bd6bbfe1a3a05a994e6deb4af6d4461fb673a97a60dec9",
+  "policy": "e0e88352a62d5af735bfe607ee0d7789869e3e6053d5379433d3d356ea3a144a",
+  "dev_selection": "67e5d405ba0ed1c3200053754f1a11988628cffea815a0752340a6f18cc070e8",
+  "proxy_associations": "90676edc796d3b0167dcb9ef2b4de0e29aef43fadbf80fde22ebf38bcf6de5df",
+  "lr_coefficients": "d1df510021eedf3cad88215d48a046ff412a7c0b3ced0b34def087f9026aafd1",
+  "permutation": "e6e31d8d00a50df9a6359bb4d73419f979aa95dfa31229ed2fec6163afabbdaa",
+  "age_by_mode": "da85f86dc4f3b4792d8b18911dc03a00afc927a19b323a4508bb2fceebda27ff",
+  "addendum": "f2f2336e3f7a18c22192b5e3a06fecfe746e35b8fbde27df53a5b3c7a26edf85"
+ },
+ "held_out_data_reopened": false,
+ "models_refitted": false,
+ "outputs": [
+  "b_vs_c_disparity_change.csv",
+  "c_vs_cs_disparity_change.csv",
+  "c_vs_cs_subgroup_changes.csv",
+  "dev_vs_test_selection.csv",
+  "fairness_attribute_summary.csv",
+  "fairness_disparities.csv",
+  "proxy_evidence.csv",
+  "selection_overlap.csv"
+ ]
+}

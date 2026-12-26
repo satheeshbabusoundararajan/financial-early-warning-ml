@@ -1,0 +1,12 @@
+{
+  "baseline_reproduction_max_abs_diff": {
+    "imbalance|B|random_forest|none": 0.0,
+    "imbalance|B|logistic_regression|none": 9.71445146547012e-17,
+    "imbalance|C|gradient_boosting|none": 9.71445146547012e-17,
+    "imbalance|C|logistic_regression|none": 9.8879238130678e-17
+  },
+  "oof_coverage_experiments": 36,
+  "n_experiments": 36,
+  "precision_floor_multiple": 2.0,
+  "prevalence": 0.11359141000282566
+}
